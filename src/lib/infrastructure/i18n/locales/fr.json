@@ -8,13 +8,13 @@
   },
   "hero": {
     "available": "Disponible pour de nouveaux projets",
-    "fullstack": "Développeur Full Stack",
+    "fullstack": "Applications IA & Systèmes Agentiques",
     "title": "Ingénieur IA",
     "titleOrder": [
       "title",
       "fullstack"
     ],
-    "codeRole": "Ingénieur IA & Développeur Full Stack",
+    "codeRole": "Ingénieur IA - Applications IA & Systèmes Agentiques",
     "description": "Ingénieur IA et Développeur Full Stack avec plus de 5 ans d'expérience : RAG, agents IA et applications LLM en production, construits sur une base web et mobile solide (TypeScript, Python, Flutter, Docker).",
     "viewProjects": "Voir mes projets",
     "contactMe": "Me contacter",

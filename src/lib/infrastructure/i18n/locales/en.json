@@ -9,12 +9,12 @@
   "hero": {
     "available": "Available for new projects",
     "fullstack": "AI Engineer",
-    "title": "Full Stack Developer",
+    "title": "AI Applications & Agentic Systems",
     "titleOrder": [
       "fullstack",
       "title"
     ],
-    "codeRole": "AI Engineer & Full Stack Developer",
+    "codeRole": "AI Engineer - AI Applications & Agentic Systems",
     "description": "AI Engineer and Full Stack Developer with over 5 years of experience: RAG, AI agents and production-ready LLM applications, built on a solid web and mobile foundation (TypeScript, Python, Flutter, Docker).",
     "viewProjects": "View my projects",
     "contactMe": "Contact me",
