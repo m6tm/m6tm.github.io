@@ -15,7 +15,7 @@
       "fullstack"
     ],
     "codeRole": "Ingénieur IA - Applications IA & Systèmes Agentiques",
-    "description": "Ingénieur IA et Développeur Full Stack avec plus de 5 ans d'expérience : RAG, agents IA et applications LLM en production, construits sur une base web et mobile solide (TypeScript, Python, Flutter, Docker).",
+    "description": "Ingénieur IA avec plus de 5 ans d'expérience : applications IA et systèmes agentiques, RAG, agents IA et applications LLM en production, construits sur une base web et mobile solide (TypeScript, Python, Flutter, Docker).",
     "viewProjects": "Voir mes projets",
     "contactMe": "Me contacter",
     "passion": "Construire des systèmes IA utiles et fiables",
@@ -28,9 +28,9 @@
   "about": {
     "tag": "A propos",
     "title": "Qui suis-je ?",
-    "altImage": "MABOA Daniel Emmanuel - Ingénieur IA & Développeur Full Stack",
+    "altImage": "MABOA Daniel Emmanuel - Ingénieur IA",
     "experienceBadge": "ans d'expérience",
-    "intro": "Ingénieur IA et Développeur Full Stack avec plus de 5 ans d'expérience dans la conception et le déploiement d'applications web, mobiles et de systèmes IA en production.",
+    "intro": "Ingénieur IA spécialisé en applications IA et systèmes agentiques, avec plus de 5 ans d'expérience dans la conception et le déploiement d'applications web, mobiles et de systèmes IA en production.",
     "paragraph1": "Je construis des applications complètes, de la base de données à l'interface, et je concentre aujourd'hui mon travail sur l'IA appliquée : RAG, LangChain, LangGraph et intégrations LLM (Gemini) dans de vrais produits.",
     "paragraph2": "Côté backend, je travaille avec Node.js et Python (Express, Flask) sur PostgreSQL, MongoDB et Redis ; côté frontend, en TypeScript avec Next.js et Angular, plus du mobile en Flutter ; côté DevOps, avec Docker, GitHub Actions et du monitoring en production.",
     "highlights": {
@@ -103,7 +103,7 @@
     }
   },
   "footer": {
-    "brand": "Développeur FullStack passionné par la création de solutions digitales innovantes.",
+    "brand": "Ingénieur IA passionné par la création de solutions IA et digitales innovantes.",
     "rights": "Tous droits réservés."
   },
   "projectData": {

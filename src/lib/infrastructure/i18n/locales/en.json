@@ -15,7 +15,7 @@
       "title"
     ],
     "codeRole": "AI Engineer - AI Applications & Agentic Systems",
-    "description": "AI Engineer and Full Stack Developer with over 5 years of experience: RAG, AI agents and production-ready LLM applications, built on a solid web and mobile foundation (TypeScript, Python, Flutter, Docker).",
+    "description": "AI Engineer with over 5 years of experience: AI applications and agentic systems, RAG, AI agents and production-ready LLM applications, built on a solid web and mobile foundation (TypeScript, Python, Flutter, Docker).",
     "viewProjects": "View my projects",
     "contactMe": "Contact me",
     "passion": "Building AI systems that actually serve businesses",
@@ -28,9 +28,9 @@
   "about": {
     "tag": "About",
     "title": "Who am I?",
-    "altImage": "MABOA Daniel Emmanuel - AI Engineer & Full Stack Developer",
+    "altImage": "MABOA Daniel Emmanuel - AI Engineer",
     "experienceBadge": "years of experience",
-    "intro": "AI Engineer and Full Stack Developer with over 5 years of experience designing and shipping web, mobile and production AI systems.",
+    "intro": "AI Engineer specialized in AI applications and agentic systems, with over 5 years of experience designing and shipping web, mobile and production AI systems.",
     "paragraph1": "I build complete applications, from the database to the interface, and I now focus on putting AI to work where it creates value: RAG, LangChain, LangGraph and LLM integrations (Gemini) inside real products.",
     "paragraph2": "On the backend I work with Node.js and Python (Express, Flask) on PostgreSQL, MongoDB and Redis; on the frontend with TypeScript, Next.js and Angular, plus Flutter for mobile; and on the DevOps side with Docker, GitHub Actions and production monitoring.",
     "highlights": {
@@ -103,7 +103,7 @@
     }
   },
   "footer": {
-    "brand": "FullStack Developer passionate about creating innovative digital solutions.",
+    "brand": "AI Engineer passionate about building AI and digital solutions.",
     "rights": "All rights reserved."
   },
   "projectData": {
