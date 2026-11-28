@@ -25,6 +25,12 @@ export class StaticSkillRepository implements SkillRepository {
             skills: ['MySQL', 'MariaDB', 'PostgreSQL', 'MongoDB', 'Supabase', 'Prisma']
         },
         {
+            id: 'ia',
+            name: 'IA & Automatisation',
+            icon: 'ia',
+            skills: ['LangChain', 'LangGraph', 'RAG', 'Gemini API', 'MCP', 'Inngest']
+        },
+        {
             id: 'devops',
             name: 'DevOps & Tools',
             icon: 'devops',

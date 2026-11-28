@@ -8,14 +8,17 @@
   },
   "hero": {
     "available": "Available for new projects",
-    "fullstack": "Fullstack",
-    "title": "Developer",
-    "titleOrder": ["fullstack", "title"],
-    "codeRole": "Fullstack Developer",
-    "description": "FullStack Developer with over 5 years of experience in designing and deploying high-performance web and mobile applications. Expert in process optimization via CI/CD and Docker.",
+    "fullstack": "AI Engineer",
+    "title": "Full Stack Developer",
+    "titleOrder": [
+      "fullstack",
+      "title"
+    ],
+    "codeRole": "AI Engineer & Full Stack Developer",
+    "description": "AI Engineer and Full Stack Developer with over 5 years of experience: RAG, AI agents and production-ready LLM applications, built on a solid web and mobile foundation (TypeScript, Python, Flutter, Docker).",
     "viewProjects": "View my projects",
     "contactMe": "Contact me",
-    "passion": "Building innovative products",
+    "passion": "Building AI systems that actually serve businesses",
     "stats": {
       "years": "Years of experience",
       "projects": "Projects completed",
@@ -25,11 +28,11 @@
   "about": {
     "tag": "About",
     "title": "Who am I?",
-    "altImage": "MABOA Daniel Emmanuel - FullStack Developer",
+    "altImage": "MABOA Daniel Emmanuel - AI Engineer & Full Stack Developer",
     "experienceBadge": "years of experience",
-    "intro": "Passionate FullStack Developer with over 5 years of experience in designing and deploying high-performance web and mobile applications.",
-    "paragraph1": "Expert in development process optimization through CI/CD pipelines and Docker, I am passionate about AI solutions integration and Agile project management.",
-    "paragraph2": "I master NextJs, Angular, Flutter for frontend, Node.js, Laravel, Springboot for backend, as well as Docker, Github Action and Google Cloud Platform for DevOps.",
+    "intro": "AI Engineer and Full Stack Developer with over 5 years of experience designing and shipping web, mobile and production AI systems.",
+    "paragraph1": "I build complete applications, from the database to the interface, and I now focus on putting AI to work where it creates value: RAG, LangChain, LangGraph and LLM integrations (Gemini) inside real products.",
+    "paragraph2": "On the backend I work with Node.js and Python (Express, Flask) on PostgreSQL, MongoDB and Redis; on the frontend with TypeScript, Next.js and Angular, plus Flutter for mobile; and on the DevOps side with Docker, GitHub Actions and production monitoring.",
     "highlights": {
       "cleanCode": "Clean and maintainable code",
       "performance": "Optimized performance",
@@ -46,7 +49,8 @@
       "frontend": "Frontend",
       "backend": "Backend",
       "database": "Database",
-      "devops": "DevOps & Tools"
+      "devops": "DevOps & Tools",
+      "ia": "AI & Automation"
     }
   },
   "projects": {
@@ -240,9 +244,15 @@
         }
       ],
       "credentials": [
-        { "role": "Buyer" },
-        { "role": "Seller" },
-        { "role": "Affiliate" }
+        {
+          "role": "Buyer"
+        },
+        {
+          "role": "Seller"
+        },
+        {
+          "role": "Affiliate"
+        }
       ]
     },
     "pepites-academy": {

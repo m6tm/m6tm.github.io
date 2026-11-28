@@ -8,14 +8,17 @@
   },
   "hero": {
     "available": "Disponible para nuevos proyectos",
-    "fullstack": "Fullstack",
-    "title": "Desarrollador",
-    "titleOrder": ["title", "fullstack"],
-    "codeRole": "Desarrollador Fullstack",
-    "description": "Desarrollador FullStack con más de 5 años de experiencia en el diseño y despliegue de aplicaciones web y móviles de alto rendimiento. Experto en optimización de procesos mediante CI/CD y Docker.",
+    "fullstack": "Desarrollador Full Stack",
+    "title": "Ingeniero de IA",
+    "titleOrder": [
+      "title",
+      "fullstack"
+    ],
+    "codeRole": "Ingeniero de IA & Desarrollador Full Stack",
+    "description": "Ingeniero de IA y Desarrollador Full Stack con más de 5 años de experiencia: RAG, agentes de IA y aplicaciones LLM en producción, construidos sobre una base web y móvil sólida (TypeScript, Python, Flutter, Docker).",
     "viewProjects": "Ver mis proyectos",
     "contactMe": "Contactarme",
-    "passion": "Construir productos innovadores",
+    "passion": "Construir sistemas de IA útiles y fiables",
     "stats": {
       "years": "Años de experiencia",
       "projects": "Proyectos completados",
@@ -25,11 +28,11 @@
   "about": {
     "tag": "Sobre mí",
     "title": "¿Quién soy?",
-    "altImage": "MABOA Daniel Emmanuel - Desarrollador FullStack",
+    "altImage": "MABOA Daniel Emmanuel - Ingeniero de IA & Desarrollador Full Stack",
     "experienceBadge": "años de experiencia",
-    "intro": "Desarrollador FullStack apasionado con más de 5 años de experiencia en el diseño y despliegue de aplicaciones web y móviles de alto rendimiento.",
-    "paragraph1": "Experto en optimización de procesos de desarrollo mediante pipelines CI/CD y Docker, apasionado por la integración de soluciones de IA y la gestión de proyectos Agile.",
-    "paragraph2": "Domino NextJs, Angular, Flutter para el frontend, Node.js, Laravel, Springboot para el backend, así como Docker, Github Action y Google Cloud Platform para DevOps.",
+    "intro": "Ingeniero de IA y Desarrollador Full Stack con más de 5 años de experiencia en el diseño y despliegue de aplicaciones web, móviles y sistemas de IA en producción.",
+    "paragraph1": "Diseño aplicaciones completas, desde la base de datos hasta la interfaz, y hoy concentro mi trabajo en la IA aplicada: RAG, LangChain, LangGraph e integraciones de LLM (Gemini) en productos reales.",
+    "paragraph2": "En el backend trabajo con Node.js y Python (Express, Flask) sobre PostgreSQL, MongoDB y Redis; en el frontend con TypeScript, Next.js y Angular, más Flutter para móvil; y en DevOps con Docker, GitHub Actions y monitoreo en producción.",
     "highlights": {
       "cleanCode": "Código limpio y mantenible",
       "performance": "Rendimiento optimizado",
@@ -46,7 +49,8 @@
       "frontend": "Frontend",
       "backend": "Backend",
       "database": "Base de datos",
-      "devops": "DevOps y Herramientas"
+      "devops": "DevOps y Herramientas",
+      "ia": "IA & Automatización"
     }
   },
   "projects": {
@@ -240,9 +244,15 @@
         }
       ],
       "credentials": [
-        { "role": "Comprador" },
-        { "role": "Vendedor" },
-        { "role": "Afiliado" }
+        {
+          "role": "Comprador"
+        },
+        {
+          "role": "Vendedor"
+        },
+        {
+          "role": "Afiliado"
+        }
       ]
     },
     "pepites-academy": {
