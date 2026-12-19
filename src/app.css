@@ -347,7 +347,7 @@ button {
   transform: translateX(-50%);
   z-index: 1000;
   width: calc(100% - 2rem);
-  max-width: 900px;
+  max-width: 1000px;
 }
 
 .nav-pill {
@@ -391,6 +391,7 @@ button {
 
 .nav-link {
   display: block;
+  white-space: nowrap;
   padding: 0.5rem 0.875rem;
   color: var(--text-secondary);
   font-size: 0.875rem;
@@ -2084,6 +2085,36 @@ button {
 
   .modal-sidebar {
     position: static;
+  }
+}
+
+/* Menu compact dès que les 6 liens + langues ne tiennent plus sur une ligne */
+@media (max-width: 1060px) {
+  .nav-menu-desktop,
+  .nav-language-switcher.desktop {
+    display: none;
+  }
+
+  .nav-pill {
+    justify-content: flex-start;
+  }
+
+  .nav-logo {
+    margin-right: auto;
+  }
+
+  .nav-actions {
+    order: 2;
+  }
+
+  .nav-toggle {
+    order: 3;
+  }
+
+  .nav-toggle,
+  .mobile-menu,
+  .mobile-menu-overlay {
+    display: flex;
   }
 }
 
