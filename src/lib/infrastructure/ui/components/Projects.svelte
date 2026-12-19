@@ -129,7 +129,7 @@
                   {$_('projects.private')}
                 </span>
               {/if}
-              {#if project.gallery && project.gallery.length > 0}
+              {#if (project.gallery && project.gallery.length > 0) || project.longDescription || (project.features && project.features.length > 0)}
                 <button
                   class="project-link"
                   onclick={() => onOpenDetails(project)}

@@ -77,7 +77,38 @@ export class StaticProjectRepository implements ProjectRepository {
                 'NotchPay': "C'est la passerelle pensée pour l'Afrique : paiements Mobile Money en FCFA et payouts vendeurs, je n'ai rien trouvé d'aussi adapté."
             },
             demoUrl: 'https://linkyza.vercel.app/',
-            isPrivate: true
+            isPrivate: true,
+            features: [
+                "Boutiques multi-vendeurs pour produits digitaux et cours en ligne",
+                "Checkout en FCFA avec NotchPay, et paiement PayPal",
+                "Livraison digitale automatisée après paiement",
+                "Commissions calculées automatiquement",
+                "Nouvelles tentatives de paiement et notifications par email"
+            ],
+            longDescription: "Linkyza est une plateforme de vente de produits digitaux et de cours en ligne pensée pour l'Afrique. Chaque vendeur dispose de sa boutique, les clients paient en FCFA via NotchPay ou par PayPal, et la livraison digitale comme les commissions sont automatisées. L'application repose sur Next.js 16 et TypeScript, avec Supabase et Prisma (plus de 40 modèles métier) pour les données, et Inngest pour les tâches de fond. C'est un prototype fonctionnel, toujours en développement.",
+            stackDetails: [
+                {
+                    category: "Frontend",
+                    items: [
+                        "Next.js 16 : App Router et rendu hybride",
+                        "TypeScript : typage strict sur l'ensemble du code"
+                    ]
+                },
+                {
+                    category: "Données & Paiements",
+                    items: [
+                        "Supabase : PostgreSQL managé, authentification et stockage",
+                        "Prisma : plus de 40 modèles métier",
+                        "NotchPay & PayPal : paiements en FCFA et à l'international"
+                    ]
+                },
+                {
+                    category: "Automatisation",
+                    items: [
+                        "Inngest : synchronisation des transactions, emails et nouvelles tentatives de paiement"
+                    ]
+                }
+            ]
         },
         {
             id: 'k-sport',
@@ -91,7 +122,6 @@ export class StaticProjectRepository implements ProjectRepository {
                 'Supabase': "Pour un site vitrine, pas besoin de backend dédié : je gère contenus et formulaires directement avec.",
                 'SEO': "J'y ai passé du temps exprès : balises, sitemap et performances soignés pour que clubs et athlètes nous trouvent."
             },
-            demoUrl: 'https://k-sportagency.com/',
             features: [
                 "Management de carrière global et stratégique",
                 "Recherche et négociation de contrats professionnels",
@@ -166,7 +196,6 @@ export class StaticProjectRepository implements ProjectRepository {
                 'LangChain': "Je m'en sers pour le RAG : embeddings, récupération de contexte et orchestration des prompts, sans tout réinventer.",
                 'Inngest': "Je l'ai branché pour synchroniser les paramètres et notifier, sans jamais bloquer l'utilisateur."
             },
-            demoUrl: 'https://hugbot-ai.vercel.app/',
             isPrivate: true
         },
         {
@@ -359,7 +388,7 @@ export class StaticProjectRepository implements ProjectRepository {
                 'Astro': "C'est une app qui vit en tâche de fond : je lui ai fait une interface quasi sans JavaScript, discrète et rapide.",
                 'TypeScript': "Ça me sécurise les échanges entre l'interface et les commandes Rust via les IPC de Tauri."
             },
-            githubUrl: 'https://github.com/m6tm/poweralert',
+            isPrivate: true,
             featured: false,
             features: [
                 "Surveillance précise et temps réel du niveau de batterie",

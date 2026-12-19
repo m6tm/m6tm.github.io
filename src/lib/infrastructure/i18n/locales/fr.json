@@ -1,7 +1,8 @@
 {
   "nav": {
     "home": "Accueil",
-    "about": "A propos",
+    "about": "À propos",
+    "experience": "Parcours",
     "skills": "Compétences",
     "projects": "Projets",
     "contact": "Contact"
@@ -26,7 +27,7 @@
     }
   },
   "about": {
-    "tag": "A propos",
+    "tag": "À propos",
     "title": "Qui suis-je ?",
     "altImage": "MABOA Daniel Emmanuel - Ingénieur IA",
     "experienceBadge": "ans d'expérience",
@@ -40,6 +41,48 @@
     },
     "discussProject": "Discutons de votre projet",
     "downloadCv": "Télécharger mon CV"
+  },
+  "experience": {
+    "title": "Parcours professionnel",
+    "description": "Les entreprises où j'ai conçu et livré des produits en production",
+    "items": [
+      {
+        "role": "Développeur logiciel",
+        "company": "Innovative Technology Sarl",
+        "location": "Douala, Cameroun",
+        "period": "Août 2025 – Aujourd'hui",
+        "highlights": [
+          "Développement et maintenance d'applications de core banking en production : comptes, prêts, virements et épargne",
+          "Intégration d'API bancaires tierces pour les paiements, le reporting financier et la conformité",
+          "Pipelines CI/CD, conteneurisation Docker et monitoring proactif de la production",
+          "Contribution à un environnement bancaire affichant 99,9 % de disponibilité"
+        ]
+      },
+      {
+        "role": "Développeur Full-Stack",
+        "company": "Obosso IT (Groupe AFAYA)",
+        "location": "Douala, Cameroun",
+        "period": "Juil. 2023 – Juil. 2025",
+        "highlights": [
+          "Application web de gestion médicale et hospitalière pour le Groupe AFAYA",
+          "Conception et lancement de Medin Plus, réseau social de partage sécurisé de cas cliniques entre médecins",
+          "Click & Go, application mobile de covoiturage en architecture microservices",
+          "Pipelines CI/CD et images Docker optimisées : temps de build et de chargement réduits de 30 %"
+        ]
+      },
+      {
+        "role": "Développeur Full-Stack / Team Leader",
+        "company": "AGMA Organisation Technologies",
+        "location": "Montréal, Canada (à distance)",
+        "period": "Juin 2021 – Juil. 2023",
+        "highlights": [
+          "Plateforme Kanban intégrée : emails, facturation, gestion clients et suivi de projets",
+          "Application desktop Python de suivi du temps pour le travail à distance",
+          "Refonte de l'antivirus DrakaShield en C# avec Guna UI",
+          "Pilotage de la livraison technique en Agile/Scrum avec des pratiques DevOps"
+        ]
+      }
+    ]
   },
   "skills": {
     "tag": "Compétences",
@@ -150,7 +193,38 @@
     },
     "linkyza": {
       "title": "Linkyza - Plateforme de vente de produits digitaux",
-      "description": "Plateforme de vente de produits digitaux et de cours en ligne pensée pour l'Afrique : boutiques multi-vendeurs, checkout avec paiement NotchPay (FCFA), livraison digitale et système de commissions intégré."
+      "description": "Plateforme de vente de produits digitaux et de cours en ligne pensée pour l'Afrique : boutiques multi-vendeurs, checkout avec paiement NotchPay (FCFA), livraison digitale et système de commissions intégré.",
+      "longDescription": "Linkyza est une plateforme de vente de produits digitaux et de cours en ligne pensée pour l'Afrique. Chaque vendeur dispose de sa boutique, les clients paient en FCFA via NotchPay ou par PayPal, et la livraison digitale comme les commissions sont automatisées. L'application repose sur Next.js 16 et TypeScript, avec Supabase et Prisma (plus de 40 modèles métier) pour les données, et Inngest pour les tâches de fond. C'est un prototype fonctionnel, toujours en développement.",
+      "features": [
+        "Boutiques multi-vendeurs pour produits digitaux et cours en ligne",
+        "Checkout en FCFA avec NotchPay, et paiement PayPal",
+        "Livraison digitale automatisée après paiement",
+        "Commissions calculées automatiquement",
+        "Nouvelles tentatives de paiement et notifications par email"
+      ],
+      "stackDetails": [
+        {
+          "category": "Frontend",
+          "items": [
+            "Next.js 16 : App Router et rendu hybride",
+            "TypeScript : typage strict sur l'ensemble du code"
+          ]
+        },
+        {
+          "category": "Données & Paiements",
+          "items": [
+            "Supabase : PostgreSQL managé, authentification et stockage",
+            "Prisma : plus de 40 modèles métier",
+            "NotchPay & PayPal : paiements en FCFA et à l'international"
+          ]
+        },
+        {
+          "category": "Automatisation",
+          "items": [
+            "Inngest : synchronisation des transactions, emails et nouvelles tentatives de paiement"
+          ]
+        }
+      ]
     },
     "k-sport": {
       "title": "K-Sport Agency",

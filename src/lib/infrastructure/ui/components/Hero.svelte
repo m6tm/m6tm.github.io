@@ -95,7 +95,7 @@
           <span class="stat-label">{$_('hero.stats.projects')}</span>
         </div>
         <div class="stat">
-          <span class="stat-number-2">2</span>
+          <span class="stat-number-2">3</span>
           <span class="stat-label">{$_('hero.stats.companies')}</span>
         </div>
       </div>

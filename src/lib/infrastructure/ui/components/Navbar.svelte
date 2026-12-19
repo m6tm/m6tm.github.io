@@ -58,6 +58,7 @@
     <ul class="nav-menu nav-menu-desktop">
       <li><a href="#accueil" class="nav-link">{$_('nav.home')}</a></li>
       <li><a href="#about" class="nav-link">{$_('nav.about')}</a></li>
+      <li><a href="#experience" class="nav-link">{$_('nav.experience')}</a></li>
       <li><a href="#skills" class="nav-link">{$_('nav.skills')}</a></li>
       <li><a href="#projects" class="nav-link">{$_('nav.projects')}</a></li>
       <li><a href="#contact" class="nav-link nav-cta">{$_('nav.contact')}</a></li>
@@ -183,10 +184,46 @@
       </li>
       <li>
         <a
-          href="#skills"
+          href="#experience"
           class="mobile-nav-link"
           onclick={closeMobileMenu}
           style="--index: 2"
+        >
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+          </svg>
+          <span>{$_('nav.experience')}</span>
+          <svg
+            class="arrow"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </a>
+      </li>
+      <li>
+        <a
+          href="#skills"
+          class="mobile-nav-link"
+          onclick={closeMobileMenu}
+          style="--index: 3"
         >
           <svg
             width="20"
@@ -223,7 +260,7 @@
           href="#projects"
           class="mobile-nav-link"
           onclick={closeMobileMenu}
-          style="--index: 3"
+          style="--index: 4"
         >
           <svg
             width="20"

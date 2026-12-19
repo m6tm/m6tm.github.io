@@ -2,6 +2,7 @@
   "nav": {
     "home": "Home",
     "about": "About",
+    "experience": "Experience",
     "skills": "Skills",
     "projects": "Projects",
     "contact": "Contact"
@@ -40,6 +41,48 @@
     },
     "discussProject": "Let's discuss your project",
     "downloadCv": "Download Resume"
+  },
+  "experience": {
+    "title": "Professional experience",
+    "description": "The companies where I designed and shipped production software",
+    "items": [
+      {
+        "role": "Software Developer",
+        "company": "Innovative Technology Sarl",
+        "location": "Douala, Cameroon",
+        "period": "Aug 2025 – Present",
+        "highlights": [
+          "Develop and maintain core banking applications in production: accounts, loans, transfers and savings",
+          "Integrate third-party banking APIs for payments, financial reporting and compliance workflows",
+          "Build CI/CD pipelines, containerize applications with Docker and introduce proactive production monitoring",
+          "Contribute to a banking environment reporting 99.9% system availability"
+        ]
+      },
+      {
+        "role": "Full-Stack Developer",
+        "company": "Obosso IT (AFAYA Group)",
+        "location": "Douala, Cameroon",
+        "period": "Jul 2023 – Jul 2025",
+        "highlights": [
+          "Developed a web-based medical and hospital management application for AFAYA Group",
+          "Designed and launched Medin Plus, a healthcare social network for secure clinical case sharing among physicians",
+          "Built Click & Go, a mobile carpooling application based on a microservices architecture",
+          "Implemented CI/CD pipelines and optimized Docker images, reducing build and load times by 30%"
+        ]
+      },
+      {
+        "role": "Full-Stack Developer / Team Leader",
+        "company": "AGMA Organisation Technologies",
+        "location": "Montreal, Canada (remote)",
+        "period": "Jun 2021 – Jul 2023",
+        "highlights": [
+          "Developed an integrated Kanban platform combining email, invoicing, client management and project tracking",
+          "Built a Python desktop time-tracking application for remote workers",
+          "Redesigned DrakaShield antivirus software in C# using Guna UI",
+          "Led engineering delivery within an Agile/Scrum process and applied DevOps practices"
+        ]
+      }
+    ]
   },
   "skills": {
     "tag": "Skills",
@@ -150,7 +193,38 @@
     },
     "linkyza": {
       "title": "Linkyza - Digital Products Sales Platform",
-      "description": "Digital products and online courses selling platform designed for Africa: multi-vendor shops, checkout with NotchPay payments (FCFA), digital delivery and a built-in commission system."
+      "description": "Digital products and online courses selling platform designed for Africa: multi-vendor shops, checkout with NotchPay payments (FCFA), digital delivery and a built-in commission system.",
+      "longDescription": "Linkyza is a platform for selling digital products and online courses, built for Africa. Each seller gets their own storefront, customers pay in FCFA through NotchPay or with PayPal, and digital delivery and commissions are automated. The app is built with Next.js 16 and TypeScript, with Supabase and Prisma (more than 40 business models) for data, and Inngest for background jobs. It is a functional prototype, still under development.",
+      "features": [
+        "Multi-vendor storefronts for digital products and online courses",
+        "FCFA checkout with NotchPay, plus PayPal",
+        "Automated digital delivery after payment",
+        "Automatically calculated commissions",
+        "Payment retries and email notifications"
+      ],
+      "stackDetails": [
+        {
+          "category": "Frontend",
+          "items": [
+            "Next.js 16: App Router and hybrid rendering",
+            "TypeScript: strict typing across the codebase"
+          ]
+        },
+        {
+          "category": "Data & Payments",
+          "items": [
+            "Supabase: managed PostgreSQL, authentication and storage",
+            "Prisma: more than 40 business models",
+            "NotchPay & PayPal: payments in FCFA and internationally"
+          ]
+        },
+        {
+          "category": "Automation",
+          "items": [
+            "Inngest: transaction sync, emails and payment retries"
+          ]
+        }
+      ]
     },
     "k-sport": {
       "title": "K-Sport Agency",
@@ -299,6 +373,39 @@
           "items": [
             "NestJS 11 microservice with Socket.io gateways",
             "Redis planned for horizontal scaling"
+          ]
+        }
+      ]
+    },
+    "poweralert": {
+      "title": "PowerAlert - Desktop Battery Monitoring",
+      "description": "A modern, high-performance desktop app to monitor your computer's battery: smart alerts at configurable thresholds, a health dashboard (cycles, wear, temperature, power draw) and analytical history. Built with Tauri and Rust.",
+      "longDescription": "PowerAlert is a desktop application designed to maximize battery life and longevity. It combines Rust for low-level system access with Astro for a fast, modern interface. Its Clean Architecture keeps maintenance simple and the app robust.",
+      "features": [
+        "Precise, real-time battery level monitoring",
+        "Smart alerts for critical and end-of-charge thresholds",
+        "Battery health dashboard: cycles, wear, temperature and power draw in watts",
+        "Analytical battery history with local persistence",
+        "Optional launch at system startup (Windows)",
+        "Quick access from a dedicated system tray icon",
+        "Robust, highly testable hexagonal architecture"
+      ],
+      "stackDetails": [
+        {
+          "category": "Software Architecture",
+          "items": [
+            "Clean Architecture (Hexagonal): strict separation of domain, application and infrastructure.",
+            "Ports & Adapters: external services and UI fully decoupled.",
+            "Dependency Inversion: supports testability and modular evolution."
+          ]
+        },
+        {
+          "category": "Development Stack",
+          "items": [
+            "Tauri 2.10 & Rust: lightweight, secure and fast backend engine (battery, tokio crates).",
+            "Astro 6: modern framework for a fast, responsive UI.",
+            "TypeScript: strong typing and more reliable frontend code.",
+            "Pnpm: fast, optimized package manager."
           ]
         }
       ]

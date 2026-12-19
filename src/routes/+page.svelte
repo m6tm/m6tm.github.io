@@ -2,6 +2,7 @@
   import Navbar from "$lib/infrastructure/ui/components/Navbar.svelte";
   import Hero from "$lib/infrastructure/ui/components/Hero.svelte";
   import About from "$lib/infrastructure/ui/components/About.svelte";
+  import Experience from "$lib/infrastructure/ui/components/Experience.svelte";
   import Skills from "$lib/infrastructure/ui/components/Skills.svelte";
   import Projects from "$lib/infrastructure/ui/components/Projects.svelte";
   import Contact from "$lib/infrastructure/ui/components/Contact.svelte";
@@ -53,6 +54,7 @@
 <main>
   <Hero />
   <About />
+  <Experience />
   <Skills />
   <Projects onOpenDetails={openProjectDetails} />
   <Contact />

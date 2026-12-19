@@ -2,6 +2,7 @@
   "nav": {
     "home": "Inicio",
     "about": "Sobre mí",
+    "experience": "Experiencia",
     "skills": "Habilidades",
     "projects": "Proyectos",
     "contact": "Contacto"
@@ -40,6 +41,48 @@
     },
     "discussProject": "Hablemos de tu proyecto",
     "downloadCv": "Descargar mi CV"
+  },
+  "experience": {
+    "title": "Experiencia profesional",
+    "description": "Las empresas donde diseñé y entregué software en producción",
+    "items": [
+      {
+        "role": "Desarrollador de software",
+        "company": "Innovative Technology Sarl",
+        "location": "Duala, Camerún",
+        "period": "Ago. 2025 – Actualidad",
+        "highlights": [
+          "Desarrollo y mantenimiento de aplicaciones de core banking en producción: cuentas, préstamos, transferencias y ahorro",
+          "Integración de API bancarias de terceros para pagos, reporting financiero y cumplimiento normativo",
+          "Pipelines CI/CD, contenedorización con Docker y monitorización proactiva de producción",
+          "Contribución a un entorno bancario con un 99,9 % de disponibilidad"
+        ]
+      },
+      {
+        "role": "Desarrollador Full-Stack",
+        "company": "Obosso IT (Grupo AFAYA)",
+        "location": "Duala, Camerún",
+        "period": "Jul. 2023 – Jul. 2025",
+        "highlights": [
+          "Aplicación web de gestión médica y hospitalaria para el Grupo AFAYA",
+          "Diseño y lanzamiento de Medin Plus, red social para compartir casos clínicos de forma segura entre médicos",
+          "Click & Go, aplicación móvil de coche compartido con arquitectura de microservicios",
+          "Pipelines CI/CD e imágenes Docker optimizadas: tiempos de build y de carga reducidos un 30 %"
+        ]
+      },
+      {
+        "role": "Desarrollador Full-Stack / Team Leader",
+        "company": "AGMA Organisation Technologies",
+        "location": "Montreal, Canadá (remoto)",
+        "period": "Jun. 2021 – Jul. 2023",
+        "highlights": [
+          "Plataforma Kanban integrada: correo, facturación, gestión de clientes y seguimiento de proyectos",
+          "Aplicación de escritorio en Python para el control de tiempo del trabajo remoto",
+          "Rediseño del antivirus DrakaShield en C# con Guna UI",
+          "Dirección de la entrega técnica en Agile/Scrum con prácticas DevOps"
+        ]
+      }
+    ]
   },
   "skills": {
     "tag": "Habilidades",
@@ -150,7 +193,38 @@
     },
     "linkyza": {
       "title": "Linkyza - Plataforma de venta de productos digitales",
-      "description": "Plataforma de venta de productos digitales y cursos en línea pensada para África: tiendas multi-vendedor, checkout con pago NotchPay (FCFA), entrega digital y sistema de comisiones integrado."
+      "description": "Plataforma de venta de productos digitales y cursos en línea pensada para África: tiendas multi-vendedor, checkout con pago NotchPay (FCFA), entrega digital y sistema de comisiones integrado.",
+      "longDescription": "Linkyza es una plataforma de venta de productos digitales y cursos en línea pensada para África. Cada vendedor tiene su propia tienda, los clientes pagan en FCFA con NotchPay o con PayPal, y la entrega digital y las comisiones están automatizadas. La aplicación se basa en Next.js 16 y TypeScript, con Supabase y Prisma (más de 40 modelos de negocio) para los datos, e Inngest para las tareas en segundo plano. Es un prototipo funcional, todavía en desarrollo.",
+      "features": [
+        "Tiendas multivendedor para productos digitales y cursos en línea",
+        "Checkout en FCFA con NotchPay, y pago con PayPal",
+        "Entrega digital automatizada tras el pago",
+        "Comisiones calculadas automáticamente",
+        "Reintentos de pago y notificaciones por email"
+      ],
+      "stackDetails": [
+        {
+          "category": "Frontend",
+          "items": [
+            "Next.js 16: App Router y renderizado híbrido",
+            "TypeScript: tipado estricto en todo el código"
+          ]
+        },
+        {
+          "category": "Datos y pagos",
+          "items": [
+            "Supabase: PostgreSQL gestionado, autenticación y almacenamiento",
+            "Prisma: más de 40 modelos de negocio",
+            "NotchPay y PayPal: pagos en FCFA e internacionales"
+          ]
+        },
+        {
+          "category": "Automatización",
+          "items": [
+            "Inngest: sincronización de transacciones, emails y reintentos de pago"
+          ]
+        }
+      ]
     },
     "k-sport": {
       "title": "K-Sport Agency",
@@ -299,6 +373,39 @@
           "items": [
             "Microservicio NestJS 11 con gateways Socket.io",
             "Redis previsto para el escalado horizontal"
+          ]
+        }
+      ]
+    },
+    "poweralert": {
+      "title": "PowerAlert - Monitorización de batería de escritorio",
+      "description": "Aplicación de escritorio moderna y eficiente para vigilar la batería del ordenador: alertas inteligentes con umbrales configurables, panel de salud (ciclos, desgaste, temperatura, consumo) e historial analítico. Creada con Tauri y Rust.",
+      "longDescription": "PowerAlert es una aplicación de escritorio diseñada para maximizar la autonomía y la vida útil de la batería. Combina Rust para el acceso al sistema a bajo nivel con Astro para una interfaz rápida y moderna. Su Clean Architecture simplifica el mantenimiento y hace la aplicación robusta.",
+      "features": [
+        "Monitorización precisa y en tiempo real del nivel de batería",
+        "Alertas inteligentes para umbrales críticos y de fin de carga",
+        "Panel de salud de la batería: ciclos, desgaste, temperatura y consumo en vatios",
+        "Historial analítico de la batería con persistencia local",
+        "Opción de inicio automático con el sistema (Windows)",
+        "Acceso rápido desde un icono en la bandeja del sistema",
+        "Arquitectura hexagonal robusta y fácil de probar"
+      ],
+      "stackDetails": [
+        {
+          "category": "Arquitectura de software",
+          "items": [
+            "Clean Architecture (hexagonal): separación estricta de dominio, aplicación e infraestructura.",
+            "Puertos y adaptadores: servicios externos e interfaz totalmente desacoplados.",
+            "Inversión de dependencias: favorece la testabilidad y la evolución modular."
+          ]
+        },
+        {
+          "category": "Stack de desarrollo",
+          "items": [
+            "Tauri 2.10 y Rust: motor backend ligero, seguro y rápido (crates battery, tokio).",
+            "Astro 6: framework moderno para una interfaz rápida y adaptable.",
+            "TypeScript: tipado fuerte y código frontend más fiable.",
+            "Pnpm: gestor de paquetes rápido y optimizado."
           ]
         }
       ]

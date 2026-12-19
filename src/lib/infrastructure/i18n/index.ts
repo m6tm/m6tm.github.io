@@ -147,9 +147,14 @@ function getProjectCredentialsTranslation(projectId: string): { role: string }[]
  */
 function getProjectTagJustificationsTranslation(projectId: string): Record<string, string> | undefined {
     const projectData = getProjectData(projectId);
-    if (!projectData) return undefined;
+    const fromProject = projectData?.['tagJustifications'] as Record<string, string> | undefined;
+    if (fromProject) return fromProject;
 
-    return projectData['tagJustifications'] as Record<string, string> | undefined;
+    // Les justifications sont regroupées sous projectData.tagJustifications.<id> dans les fichiers de langue.
+    const currentLocale = get(localeStore) || defaultLocale;
+    const dict = get(dictionary) as Record<string, Record<string, any>> | undefined;
+    const grouped = dict?.[currentLocale]?.['projectData']?.['tagJustifications'] as Record<string, Record<string, string>> | undefined;
+    return grouped?.[projectId];
 }
 
 /**
