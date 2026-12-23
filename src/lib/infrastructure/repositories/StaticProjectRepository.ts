@@ -76,7 +76,7 @@ export class StaticProjectRepository implements ProjectRepository {
                 'Inngest': "Je m'en sers pour fiabiliser les paiements : synchronisation des transactions et emails, avec retries automatiques.",
                 'NotchPay': "C'est la passerelle pensée pour l'Afrique : paiements Mobile Money en FCFA et payouts vendeurs, je n'ai rien trouvé d'aussi adapté."
             },
-            demoUrl: 'https://linkyza.vercel.app/',
+            demoUrl: 'https://linkyza.store',
             isPrivate: true,
             features: [
                 "Boutiques multi-vendeurs pour produits digitaux et cours en ligne",
