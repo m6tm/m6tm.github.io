@@ -192,36 +192,41 @@
       ]
     },
     "linkyza": {
-      "title": "Linkyza - Plateforme de vente de produits digitaux",
-      "description": "Plateforme de vente de produits digitaux et de cours en ligne pensée pour l'Afrique : boutiques multi-vendeurs, checkout avec paiement NotchPay (FCFA), livraison digitale et système de commissions intégré.",
-      "longDescription": "Linkyza est une plateforme de vente de produits digitaux et de cours en ligne pensée pour l'Afrique. Chaque vendeur dispose de sa boutique, les clients paient en FCFA via NotchPay ou par PayPal, et la livraison digitale comme les commissions sont automatisées. L'application repose sur Next.js 16 et TypeScript, avec Supabase et Prisma (plus de 40 modèles métier) pour les données, et Inngest pour les tâches de fond. C'est un prototype fonctionnel, toujours en développement.",
+      "title": "Linkyza - Boutique en ligne en un seul lien",
+      "description": "Plateforme de vente en ligne pensée pour l'Afrique : chaque vendeur partage sa boutique par un lien ou un QR code, y vend e-books, formations et services, et ses clients paient en FCFA avec Notch Pay, sans créer de compte.",
+      "longDescription": "Linkyza donne à chaque vendeur une boutique en ligne qui tient dans un lien. Il y vend des produits numériques, des formations vidéo, des services et des articles physiques, sans abonnement : seule une commission est retenue sur les ventes payées. Ses clients ouvrent le lien, paient en FCFA avec Notch Pay sans créer de compte, puis retrouvent leur achat avec un code reçu par e-mail. Chaque paiement est vérifié avant la livraison, et le vendeur suit ses commandes, ses clients et ses revenus depuis son espace. L'application repose sur Next.js 16 et TypeScript, avec PostgreSQL et Prisma (plus de 40 modèles métier) pour les données, Better Auth pour les comptes et Inngest pour les tâches de fond. Le site est en ligne et le produit est toujours en développement.",
       "features": [
-        "Boutiques multi-vendeurs pour produits digitaux et cours en ligne",
-        "Checkout en FCFA avec NotchPay, et paiement PayPal",
-        "Livraison digitale automatisée après paiement",
-        "Commissions calculées automatiquement",
-        "Nouvelles tentatives de paiement et notifications par email"
+        "Boutique à l'adresse du vendeur, partagée par un lien ou un QR code",
+        "Produits numériques, formations vidéo en modules, services et articles physiques avec stock",
+        "Achat sans compte, payé en FCFA avec Notch Pay et vérifié avant la livraison",
+        "Téléchargement réservé à l'acheteur et suivi de chaque commande",
+        "Espace vendeur : ventes sur 7, 30 ou 90 jours, fichier clients et export CSV",
+        "Connexion par mot de passe ou code reçu par e-mail, et contrôle des appareils connectés",
+        "Application installable sur téléphone et ordinateur"
       ],
       "stackDetails": [
         {
           "category": "Frontend",
           "items": [
-            "Next.js 16 : App Router et rendu hybride",
-            "TypeScript : typage strict sur l'ensemble du code"
+            "Next.js 16 et React 19 : App Router et pages publiques rendues par le serveur pour le référencement",
+            "TypeScript : typage strict sur l'ensemble du code",
+            "Tailwind CSS 4 et TanStack Query : interface et accès aux données"
           ]
         },
         {
           "category": "Données & Paiements",
           "items": [
-            "Supabase : PostgreSQL managé, authentification et stockage",
-            "Prisma : plus de 40 modèles métier",
-            "NotchPay & PayPal : paiements en FCFA et à l'international"
+            "Supabase et Prisma 7 : PostgreSQL managé, plus de 40 modèles métier",
+            "Better Auth : comptes, sessions et codes de connexion par e-mail",
+            "Backblaze B2 : stockage privé des fichiers vendus, avec liens temporaires",
+            "Notch Pay : paiements en FCFA, confirmés par webhook et relecture des transactions"
           ]
         },
         {
-          "category": "Automatisation",
+          "category": "Automatisation & Qualité",
           "items": [
-            "Inngest : synchronisation des transactions, emails et nouvelles tentatives de paiement"
+            "Inngest : synchronisation des transactions, emails et reprises sur échec",
+            "GitHub Actions : code, types, tests et build vérifiés à chaque pull request"
           ]
         }
       ]
@@ -388,12 +393,13 @@
         "Vercel": "Je déploie sans y penser : chaque push est en production en quelques minutes, zéro configuration."
       },
       "linkyza": {
-        "Next.js 16": "Je l'ai pris pour l'App Router et le rendu hybride : la marketplace reste bien référencée tout en offrant des interactions riches.",
+        "Next.js 16": "Je l'ai pris pour l'App Router et le rendu serveur : les boutiques restent bien référencées tout en offrant des interactions riches.",
         "TypeScript": "Avec ~40 modèles métier, je ne prends pas de risque : le typage strict me permet de refactoriser l'esprit tranquille.",
-        "Supabase": "J'ai regroupé l'essentiel au même endroit : PostgreSQL managé, auth et stockage de fichiers dans un seul service.",
+        "Supabase": "J'y garde la base PostgreSQL managée ; les comptes et les fichiers vendus ont maintenant leurs propres services.",
         "Prisma": "Le schéma dépasse 40 modèles, et Prisma me garde type-safe de bout en bout avec des migrations maîtrisées.",
+        "Better Auth": "J'y ai déplacé les comptes et les sessions : tout vit dans ma propre base, avec la connexion par code reçu par e-mail.",
         "Inngest": "Je m'en sers pour fiabiliser les paiements : synchronisation des transactions et emails, avec retries automatiques.",
-        "NotchPay": "C'est la passerelle pensée pour l'Afrique : paiements Mobile Money en FCFA et payouts vendeurs, je n'ai rien trouvé d'aussi adapté."
+        "NotchPay": "C'est la passerelle pensée pour l'Afrique : paiements Mobile Money en FCFA, je n'ai rien trouvé d'aussi adapté."
       },
       "k-sport": {
         "SvelteKit": "Je voulais un site premium et très rapide : le rendu serveur et les transitions fluides font le job.",

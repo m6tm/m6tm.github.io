@@ -192,36 +192,41 @@
       ]
     },
     "linkyza": {
-      "title": "Linkyza - Digital Products Sales Platform",
-      "description": "Digital products and online courses selling platform designed for Africa: multi-vendor shops, checkout with NotchPay payments (FCFA), digital delivery and a built-in commission system.",
-      "longDescription": "Linkyza is a platform for selling digital products and online courses, built for Africa. Each seller gets their own storefront, customers pay in FCFA through NotchPay or with PayPal, and digital delivery and commissions are automated. The app is built with Next.js 16 and TypeScript, with Supabase and Prisma (more than 40 business models) for data, and Inngest for background jobs. It is a functional prototype, still under development.",
+      "title": "Linkyza - An online store in a single link",
+      "description": "Online selling platform built for Africa: each seller shares their store with a link or a QR code, sells e-books, courses and services, and customers pay in FCFA with Notch Pay, without creating an account.",
+      "longDescription": "Linkyza gives each seller an online store that fits in a single link. They can sell digital products, video courses, services and physical items with no subscription: only a commission is taken on paid sales. Customers open the link, pay in FCFA with Notch Pay without creating an account, then find their purchase again with a code sent by email. Every payment is verified before delivery, and sellers track their orders, customers and revenue from their own dashboard. The app is built with Next.js 16 and TypeScript, with PostgreSQL and Prisma (more than 40 business models) for data, Better Auth for accounts and Inngest for background jobs. The site is live and the product is still under development.",
       "features": [
-        "Multi-vendor storefronts for digital products and online courses",
-        "FCFA checkout with NotchPay, plus PayPal",
-        "Automated digital delivery after payment",
-        "Automatically calculated commissions",
-        "Payment retries and email notifications"
+        "A store at the seller's own address, shared with a link or a QR code",
+        "Digital products, video courses in modules, services and physical items with stock",
+        "Checkout without an account, paid in FCFA with Notch Pay and verified before delivery",
+        "Downloads reserved for the buyer, and tracking for every order",
+        "Seller dashboard: sales over 7, 30 or 90 days, customer list and CSV export",
+        "Sign-in with a password or a code sent by email, with control over connected devices",
+        "Installable app on phone and computer"
       ],
       "stackDetails": [
         {
           "category": "Frontend",
           "items": [
-            "Next.js 16: App Router and hybrid rendering",
-            "TypeScript: strict typing across the codebase"
+            "Next.js 16 and React 19: App Router and server-rendered public pages for SEO",
+            "TypeScript: strict typing across the codebase",
+            "Tailwind CSS 4 and TanStack Query: interface and data access"
           ]
         },
         {
           "category": "Data & Payments",
           "items": [
-            "Supabase: managed PostgreSQL, authentication and storage",
-            "Prisma: more than 40 business models",
-            "NotchPay & PayPal: payments in FCFA and internationally"
+            "Supabase and Prisma 7: managed PostgreSQL, more than 40 business models",
+            "Better Auth: accounts, sessions and email sign-in codes",
+            "Backblaze B2: private storage for sold files, with temporary links",
+            "Notch Pay: payments in FCFA, confirmed by webhook and transaction re-checks"
           ]
         },
         {
-          "category": "Automation",
+          "category": "Automation & Quality",
           "items": [
-            "Inngest: transaction sync, emails and payment retries"
+            "Inngest: transaction sync, emails and retries on failure",
+            "GitHub Actions: code, types, tests and build checked on every pull request"
           ]
         }
       ]
@@ -421,12 +426,13 @@
         "Vercel": "I deploy without thinking about it: every push is in production within minutes, zero configuration."
       },
       "linkyza": {
-        "Next.js 16": "I chose it for the App Router and hybrid rendering: the marketplace stays well-ranked while offering rich interactions.",
+        "Next.js 16": "I chose it for the App Router and server rendering: stores stay well-ranked while offering rich interactions.",
         "TypeScript": "With ~40 business models, I don't take chances: strict typing lets me refactor with peace of mind.",
-        "Supabase": "I grouped the essentials in one place: managed PostgreSQL, auth and file storage in a single service.",
+        "Supabase": "I keep the managed PostgreSQL database there; accounts and sold files now have their own services.",
         "Prisma": "The schema is 40+ models, and Prisma keeps me type-safe end to end with controlled migrations.",
+        "Better Auth": "I moved accounts and sessions to it: everything lives in my own database, with sign-in by email code.",
         "Inngest": "I rely on it to make payments reliable: transaction sync and emails, with automatic retries.",
-        "NotchPay": "It's the gateway built for Africa: Mobile Money payments in FCFA and vendor payouts — I haven't found anything as fitting."
+        "NotchPay": "It's the gateway built for Africa: Mobile Money payments in FCFA — I haven't found anything as fitting."
       },
       "k-sport": {
         "SvelteKit": "I wanted a premium, very fast site: server-side rendering and smooth transitions do the job.",
