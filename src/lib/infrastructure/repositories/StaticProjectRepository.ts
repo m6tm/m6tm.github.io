@@ -129,7 +129,7 @@ export class StaticProjectRepository implements ProjectRepository {
                 'Drift': "Du SQLite typé avec des migrations contrôlées : les conversations restent sur le téléphone.",
                 'OAuth': "Pour les serveurs protégés, l'utilisateur se connecte dans son navigateur : l'app ne voit jamais son mot de passe."
             },
-            isPrivate: true,
+            githubUrl: 'https://github.com/m6tm/hubwren',
             gallery: [
                 { type: 'image', src: '/projects/hubwren/accueil.jpg' },
                 { type: 'image', src: '/projects/hubwren/premiers_pas.jpg' },
@@ -147,7 +147,7 @@ export class StaticProjectRepository implements ProjectRepository {
                 "Signalement des valeurs recopiées d'un résultat, contre les consignes cachées",
                 "Verrouillage de l'app par empreinte, visage ou code du téléphone"
             ],
-            longDescription: "Hubwren est un client MCP pour téléphone. On y ajoute sa propre clé d'IA et l'adresse de ses serveurs MCP (notes, agenda, code), puis on discute : l'IA peut demander à utiliser un outil, et l'app affiche les paramètres exacts avant de demander l'accord. L'application n'a ni compte ni serveur intermédiaire : les clés sont dans le coffre sécurisé du téléphone, et les échanges vont directement vers le fournisseur d'IA et les serveurs choisis. Elle est écrite en Flutter, avec une interface en verre dépoli, en clair et en sombre, en français et en anglais. La version 0.2.0 est une première version pour Android, et le produit est toujours en développement.",
+            longDescription: "Hubwren est un client MCP pour téléphone. On y ajoute sa propre clé d'IA et l'adresse de ses serveurs MCP (notes, agenda, code), puis on discute : l'IA peut demander à utiliser un outil, et l'app affiche les paramètres exacts avant de demander l'accord. L'application n'a ni compte ni serveur intermédiaire : les clés sont dans le coffre sécurisé du téléphone, et les échanges vont directement vers le fournisseur d'IA et les serveurs choisis. Elle est écrite en Flutter, avec une interface en verre dépoli, en clair et en sombre, en français et en anglais. Le code est open source, sous licence Apache 2.0. La version 0.2.0 est une première version pour Android, et le produit est toujours en développement.",
             stackDetails: [
                 {
                     category: "Application Mobile",
@@ -174,7 +174,7 @@ export class StaticProjectRepository implements ProjectRepository {
                     ]
                 }
             ],
-            downloadUrl: 'https://github.com/m6tm/hubwren-release/releases/latest',
+            downloadUrl: 'https://github.com/m6tm/hubwren/releases/latest',
             downloadSize: '47,8 Mo'
         },
         {
