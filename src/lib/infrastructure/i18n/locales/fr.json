@@ -50,12 +50,12 @@
         "role": "Développeur logiciel",
         "company": "Innovative Technology Sarl",
         "location": "Douala, Cameroun",
-        "period": "Août 2025 – Aujourd'hui",
+        "period": "Août 2025 – Sept. 2026",
         "highlights": [
-          "Développement et maintenance d'applications de core banking en production : comptes, prêts, virements et épargne",
-          "Intégration d'API bancaires tierces pour les paiements, le reporting financier et la conformité",
+          "Développement et maintenance de logiciels en production pour des microfinances et des institutions financières : comptes, prêts, virements et épargne",
+          "Intégration d'API tierces pour les paiements, le reporting financier et la conformité",
           "Pipelines CI/CD, conteneurisation Docker et monitoring proactif de la production",
-          "Contribution à un environnement bancaire affichant 99,9 % de disponibilité"
+          "Contribution à un environnement de production affichant 99,9 % de disponibilité"
         ]
       },
       {

@@ -50,12 +50,12 @@
         "role": "Desarrollador de software",
         "company": "Innovative Technology Sarl",
         "location": "Duala, Camerún",
-        "period": "Ago. 2025 – Actualidad",
+        "period": "Ago. 2025 – Sep. 2026",
         "highlights": [
-          "Desarrollo y mantenimiento de aplicaciones de core banking en producción: cuentas, préstamos, transferencias y ahorro",
-          "Integración de API bancarias de terceros para pagos, reporting financiero y cumplimiento normativo",
+          "Desarrollo y mantenimiento de software en producción para entidades de microfinanzas e instituciones financieras: cuentas, préstamos, transferencias y ahorro",
+          "Integración de API de terceros para pagos, reporting financiero y cumplimiento normativo",
           "Pipelines CI/CD, contenedorización con Docker y monitorización proactiva de producción",
-          "Contribución a un entorno bancario con un 99,9 % de disponibilidad"
+          "Contribución a un entorno de producción con un 99,9 % de disponibilidad"
         ]
       },
       {

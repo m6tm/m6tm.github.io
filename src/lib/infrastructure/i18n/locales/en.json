@@ -50,12 +50,12 @@
         "role": "Software Developer",
         "company": "Innovative Technology Sarl",
         "location": "Douala, Cameroon",
-        "period": "Aug 2025 – Present",
+        "period": "Aug 2025 – Sep 2026",
         "highlights": [
-          "Develop and maintain core banking applications in production: accounts, loans, transfers and savings",
-          "Integrate third-party banking APIs for payments, financial reporting and compliance workflows",
-          "Build CI/CD pipelines, containerize applications with Docker and introduce proactive production monitoring",
-          "Contribute to a banking environment reporting 99.9% system availability"
+          "Developed and maintained production software for microfinance and financial institutions: accounts, loans, transfers and savings",
+          "Integrated third-party APIs for payments, financial reporting and compliance workflows",
+          "Built CI/CD pipelines, containerized applications with Docker and introduced proactive production monitoring",
+          "Contributed to a production environment reporting 99.9% system availability"
         ]
       },
       {
