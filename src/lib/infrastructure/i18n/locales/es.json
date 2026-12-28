@@ -231,6 +231,45 @@
         }
       ]
     },
+    "hubwren": {
+      "title": "Hubwren - Tus herramientas MCP en el bolsillo",
+      "description": "Aplicación Android que conecta Claude, OpenAI o Gemini con tus servidores MCP. La IA propone usar una herramienta, la app muestra exactamente lo que se enviará y nada sale sin tu permiso.",
+      "longDescription": "Hubwren es un cliente MCP para el teléfono. Se añade la propia clave de IA y la dirección de los servidores MCP (notas, agenda, código) y se empieza a conversar: la IA puede pedir usar una herramienta, y la app muestra los parámetros exactos antes de pedir permiso. La aplicación no tiene cuenta ni servidor intermedio: las claves están en el almacén seguro del teléfono, y los intercambios van directamente al proveedor de IA y a los servidores elegidos. Está hecha con Flutter, con una interfaz de vidrio esmerilado en modo claro y oscuro, en francés e inglés. La versión 0.2.0 es una primera versión para Android, y el producto sigue en desarrollo.",
+      "features": [
+        "Conversaciones con Claude, OpenAI o Gemini, con la propia clave",
+        "Conexión a servidores MCP remotos, incluidos los protegidos con OAuth",
+        "Permiso antes de cada herramienta, con los parámetros exactos en pantalla",
+        "Reglas por herramienta (permitir siempre, bloquear) y registro de acciones",
+        "Aviso de los valores copiados de un resultado, contra las instrucciones ocultas",
+        "Bloqueo de la app con huella, rostro o código del teléfono"
+      ],
+      "stackDetails": [
+        {
+          "category": "Aplicación Móvil",
+          "items": [
+            "Flutter y Dart: interfaz animada, en modo claro y oscuro",
+            "Riverpod y GoRouter: gestión de estado y navegación",
+            "Drift (SQLite): conversaciones, reglas y registro guardados en el teléfono"
+          ]
+        },
+        {
+          "category": "IA y Protocolo MCP",
+          "items": [
+            "MCP: descubre y llama a las herramientas, recursos y prompts de los servidores",
+            "Claude, OpenAI y Gemini: un adaptador por proveedor, respuestas en streaming",
+            "OAuth con PKCE: conexión a servidores protegidos"
+          ]
+        },
+        {
+          "category": "Seguridad y Calidad",
+          "items": [
+            "Almacén seguro del teléfono: claves cifradas, nunca en la base ni en los registros",
+            "Servidor trampa: una prueba comprueba que una instrucción oculta no activa ninguna herramienta sin permiso",
+            "GitHub Actions: pruebas y recorridos completos en un emulador Android"
+          ]
+        }
+      ]
+    },
     "k-sport": {
       "title": "K-Sport Agency",
       "description": "Agencia de gestión deportiva especializada en el acompañamiento de atletas de alto nivel (fútbol, baloncesto y más). Gestión de carrera, negociación y desarrollo de imagen.",
@@ -433,6 +472,13 @@
         "Better Auth": "Moví allí las cuentas y las sesiones: todo vive en mi propia base, con acceso mediante código por correo.",
         "Inngest": "Me apoyo en él para fiabilizar los pagos: sincronización de transacciones y emails, con reintentos automáticos.",
         "NotchPay": "Es la pasarela pensada para África: pagos Mobile Money en FCFA, no encontré nada tan adecuado."
+      },
+      "hubwren": {
+        "Flutter": "Una sola base Dart para toda la app, con el control del renderizado que necesitaba para los efectos de vidrio y las animaciones.",
+        "MCP": "Es el estándar abierto para dar herramientas a una IA: se añade un servidor y sus herramientas funcionan sin código específico.",
+        "Riverpod": "Lo uso para el estado y la inyección de dependencias: cambio un servicio por uno falso en las pruebas sin tocar las pantallas.",
+        "Drift": "SQLite tipado con migraciones controladas: las conversaciones se quedan en el teléfono.",
+        "OAuth": "Para los servidores protegidos, el usuario se conecta en su navegador: la app nunca ve su contraseña."
       },
       "k-sport": {
         "SvelteKit": "Quería un sitio premium y muy rápido: el renderizado en servidor y las transiciones fluidas cumplen de sobra.",

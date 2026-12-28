@@ -231,6 +231,45 @@
         }
       ]
     },
+    "hubwren": {
+      "title": "Hubwren - Your MCP tools in your pocket",
+      "description": "Android app that connects Claude, OpenAI or Gemini to your MCP servers. The AI suggests using a tool, the app shows exactly what will be sent, and nothing leaves without your approval.",
+      "longDescription": "Hubwren is an MCP client for your phone. You add your own AI key and the address of your MCP servers (notes, calendar, code), then start chatting: the AI can ask to use a tool, and the app shows the exact parameters before asking for approval. The app has no account and no middle server: keys stay in the phone's secure storage, and requests go straight to the AI provider and servers you chose. It is built with Flutter, with a frosted-glass interface in light and dark themes, in French and English. Version 0.2.0 is a first release for Android, and the product is still in development.",
+      "features": [
+        "Chat with Claude, OpenAI or Gemini, using your own key",
+        "Connects to remote MCP servers, including those protected by OAuth",
+        "Approval before every tool, with the exact parameters on screen",
+        "Rules per tool (always allow, block) and an activity log",
+        "Flags values copied from a result, against hidden instructions",
+        "App lock with fingerprint, face or phone passcode"
+      ],
+      "stackDetails": [
+        {
+          "category": "Mobile App",
+          "items": [
+            "Flutter and Dart: animated interface, in light and dark themes",
+            "Riverpod and GoRouter: state management and navigation",
+            "Drift (SQLite): conversations, rules and log kept on the phone"
+          ]
+        },
+        {
+          "category": "AI & MCP Protocol",
+          "items": [
+            "MCP: discovers and calls the servers' tools, resources and prompts",
+            "Claude, OpenAI and Gemini: one adapter per provider, streamed answers",
+            "OAuth with PKCE: sign-in to protected servers"
+          ]
+        },
+        {
+          "category": "Security & Quality",
+          "items": [
+            "Phone secure storage: encrypted keys, never in the database or logs",
+            "Trapped server: a test checks that a hidden instruction triggers no tool without approval",
+            "GitHub Actions: tests and full journeys played on an Android emulator"
+          ]
+        }
+      ]
+    },
     "k-sport": {
       "title": "K-Sport Agency",
       "description": "Sports management agency specializing in supporting high-level athletes (football, basketball and more). Career management, negotiation and image development.",
@@ -433,6 +472,13 @@
         "Better Auth": "I moved accounts and sessions to it: everything lives in my own database, with sign-in by email code.",
         "Inngest": "I rely on it to make payments reliable: transaction sync and emails, with automatic retries.",
         "NotchPay": "It's the gateway built for Africa: Mobile Money payments in FCFA — I haven't found anything as fitting."
+      },
+      "hubwren": {
+        "Flutter": "A single Dart codebase for the whole app, with the rendering control I needed for the glass effects and animations.",
+        "MCP": "It's the open standard for giving tools to an AI: add a server and its tools work without specific code.",
+        "Riverpod": "I use it for state and dependency injection: I swap a service for a fake in tests without touching the screens.",
+        "Drift": "Typed SQLite with controlled migrations: conversations stay on the phone.",
+        "OAuth": "For protected servers, users sign in through their browser: the app never sees their password."
       },
       "k-sport": {
         "SvelteKit": "I wanted a premium, very fast site: server-side rendering and smooth transitions do the job.",

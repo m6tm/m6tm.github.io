@@ -117,6 +117,67 @@ export class StaticProjectRepository implements ProjectRepository {
             ]
         },
         {
+            id: 'hubwren',
+            title: 'Hubwren - Vos outils MCP dans votre poche',
+            description: "Application Android qui relie Claude, OpenAI ou Gemini à vos serveurs MCP. L'IA propose d'utiliser un outil, l'app montre exactement ce qui sera envoyé, et rien ne part sans votre accord.",
+            image: '/projects/hubwren/banniere.jpg',
+            tags: ['Flutter', 'MCP', 'Riverpod', 'Drift', 'OAuth'],
+            tagJustifications: {
+                'Flutter': "Une seule base Dart pour toute l'app, avec la maîtrise du rendu qu'il me fallait pour les effets de verre et les animations.",
+                'MCP': "C'est le standard ouvert pour donner des outils à une IA : un serveur ajouté, et ses outils sont utilisables sans code spécifique.",
+                'Riverpod': "Il me sert d'état et d'injection de dépendances : je remplace un service par un faux dans les tests sans toucher aux écrans.",
+                'Drift': "Du SQLite typé avec des migrations contrôlées : les conversations restent sur le téléphone.",
+                'OAuth': "Pour les serveurs protégés, l'utilisateur se connecte dans son navigateur : l'app ne voit jamais son mot de passe."
+            },
+            isPrivate: true,
+            gallery: [
+                { type: 'image', src: '/projects/hubwren/accueil.jpg' },
+                { type: 'image', src: '/projects/hubwren/premiers_pas.jpg' },
+                { type: 'image', src: '/projects/hubwren/conversation.jpg' },
+                { type: 'image', src: '/projects/hubwren/accord.jpg' },
+                { type: 'image', src: '/projects/hubwren/serveurs.jpg' },
+                { type: 'image', src: '/projects/hubwren/journal.jpg' },
+                { type: 'image', src: '/projects/hubwren/reglages_clair.jpg' }
+            ],
+            features: [
+                "Conversations avec Claude, OpenAI ou Gemini, avec sa propre clé",
+                "Connexion à des serveurs MCP distants, y compris protégés par OAuth",
+                "Accord demandé avant chaque outil, avec les paramètres exacts à l'écran",
+                "Règles par outil (toujours autoriser, bloquer) et journal des actions",
+                "Signalement des valeurs recopiées d'un résultat, contre les consignes cachées",
+                "Verrouillage de l'app par empreinte, visage ou code du téléphone"
+            ],
+            longDescription: "Hubwren est un client MCP pour téléphone. On y ajoute sa propre clé d'IA et l'adresse de ses serveurs MCP (notes, agenda, code), puis on discute : l'IA peut demander à utiliser un outil, et l'app affiche les paramètres exacts avant de demander l'accord. L'application n'a ni compte ni serveur intermédiaire : les clés sont dans le coffre sécurisé du téléphone, et les échanges vont directement vers le fournisseur d'IA et les serveurs choisis. Elle est écrite en Flutter, avec une interface en verre dépoli, en clair et en sombre, en français et en anglais. La version 0.2.0 est une première version pour Android, et le produit est toujours en développement.",
+            stackDetails: [
+                {
+                    category: "Application Mobile",
+                    items: [
+                        "Flutter et Dart : interface animée, en thème clair et sombre",
+                        "Riverpod et GoRouter : gestion d'état et navigation",
+                        "Drift (SQLite) : conversations, règles et journal gardés sur le téléphone"
+                    ]
+                },
+                {
+                    category: "IA & Protocole MCP",
+                    items: [
+                        "MCP : découverte et appel des outils, ressources et prompts des serveurs",
+                        "Claude, OpenAI et Gemini : un adaptateur par fournisseur, réponses en continu",
+                        "OAuth avec PKCE : connexion aux serveurs protégés"
+                    ]
+                },
+                {
+                    category: "Sécurité & Qualité",
+                    items: [
+                        "Coffre du téléphone : clés chiffrées, jamais dans la base ni dans les journaux",
+                        "Serveur piégé : un test vérifie qu'une consigne cachée ne déclenche aucun outil sans accord",
+                        "GitHub Actions : tests et parcours complets joués sur un émulateur Android"
+                    ]
+                }
+            ],
+            downloadUrl: 'https://github.com/m6tm/hubwren-release/releases/latest',
+            downloadSize: '47,8 Mo'
+        },
+        {
             id: 'k-sport',
             title: 'K-Sport Agency',
             description: "Agence de management sportif spécialisée dans l'accompagnement d'athlètes de haut niveau (football, basketball et plus). Gestion de carrière, négociation et développement d'image.",
