@@ -309,10 +309,6 @@
       "title": "Medin Plus - Réseau Médical",
       "description": "Application web de réseau social pour médecins avec partage de cas cliniques et collaboration professionnelle. Accès fermé et sécurisé disponible uniquement pour les médecins inscrits."
     },
-    "hugbot": {
-      "title": "Hugbot Chat AI - All in one chat",
-      "description": "Application de chat IA multi-modèles : discutez avec les meilleurs LLM (Hugging Face, OpenAI, Gemini, Claude) depuis une interface unique, avec base de connaissances RAG, notifications Telegram et mode invité."
-    },
     "fluidio": {
       "title": "Fluidio Shop",
       "description": "Marketplace e-commerce full-stack connectant vendeurs, acheteurs et affiliés : app mobile Flutter, API Flask, temps réel WebSocket, paiements mobile money (Orange Money, MTN MoMo) et géolocalisation des boutiques.",
@@ -465,14 +461,6 @@
         "Angular": "Pour une application métier complexe, je préfère sa structure typée : ça reste maintenable sur la durée.",
         "Laravel": "Je connais bien son écosystème PHP : mature, avec un ORM expressif, parfait pour l'API.",
         "Supabase": "Les données médicales sont sensibles : auth managée et RLS pour bien isoler chaque médecin."
-      },
-      "hugbot": {
-        "SvelteKit": "Je voulais une expérience de chat instantanée : sa réactivité fine et ses données serveur intégrées s'y prêtent parfaitement.",
-        "Hugging Face": "Ça me donne accès aux meilleurs LLM open source (DeepSeek, Qwen, Llama) via une API unique et économique.",
-        "Supabase": "Je persiste les conversations et l'auth avec : tout arrive en temps quasi réel sans backend maison.",
-        "Prisma": "J'ai gardé un modèle de données limpide : conversations, messages, paramètres — rien de superflu.",
-        "LangChain": "Je m'en sers pour le RAG : embeddings, récupération de contexte et orchestration des prompts, sans tout réinventer.",
-        "Inngest": "Je l'ai branché pour synchroniser les paramètres et notifier, sans jamais bloquer l'utilisateur."
       },
       "fluidio": {
         "Flutter": "Je ne voulais pas écrire deux apps : une seule base Dart me donne Android et iOS avec des performances natives.",

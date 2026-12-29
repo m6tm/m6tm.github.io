@@ -250,22 +250,6 @@ export class StaticProjectRepository implements ProjectRepository {
             isPrivate: true
         },
         {
-            id: 'hugbot',
-            title: 'Hugbot Chat AI - All in one chat',
-            description: "Application de chat IA multi-modèles : discutez avec les meilleurs LLM (Hugging Face, OpenAI, Gemini, Claude) depuis une interface unique, avec base de connaissances RAG, notifications Telegram et mode invité.",
-            image: '/projects/hugbot-ai.png',
-            tags: ['SvelteKit', 'Hugging Face', 'Supabase', 'Prisma', 'LangChain', 'Inngest'],
-            tagJustifications: {
-                'SvelteKit': "Je voulais une expérience de chat instantanée : sa réactivité fine et ses données serveur intégrées s'y prêtent parfaitement.",
-                'Hugging Face': "Ça me donne accès aux meilleurs LLM open source (DeepSeek, Qwen, Llama) via une API unique et économique.",
-                'Supabase': "Je persiste les conversations et l'auth avec : tout arrive en temps quasi réel sans backend maison.",
-                'Prisma': "J'ai gardé un modèle de données limpide : conversations, messages, paramètres — rien de superflu.",
-                'LangChain': "Je m'en sers pour le RAG : embeddings, récupération de contexte et orchestration des prompts, sans tout réinventer.",
-                'Inngest': "Je l'ai branché pour synchroniser les paramètres et notifier, sans jamais bloquer l'utilisateur."
-            },
-            isPrivate: true
-        },
-        {
             id: 'fluidio',
             title: 'Fluidio Shop',
             description: "Marketplace e-commerce full-stack connectant vendeurs, acheteurs et affiliés : app mobile Flutter, API Flask, temps réel WebSocket, paiements mobile money (Orange Money, MTN MoMo) et géolocalisation des boutiques.",

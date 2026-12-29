@@ -309,10 +309,6 @@
       "title": "Medin Plus - Red Médica",
       "description": "Aplicación web de red social para médicos con compartir casos clínicos y colaboración profesional. Acceso cerrado y seguro disponible solo para médicos inscritos."
     },
-    "hugbot": {
-      "title": "Hugbot Chat AI - All in one chat",
-      "description": "Aplicación de chat IA multi-modelos: chatea con los mejores LLM (Hugging Face, OpenAI, Gemini, Claude) desde una interfaz única, con base de conocimientos RAG, notificaciones Telegram y modo invitado."
-    },
     "fluidio": {
       "title": "Fluidio Shop",
       "description": "Marketplace e-commerce full-stack que conecta vendedores, compradores y afiliados: app móvil Flutter, API Flask, tiempo real WebSocket, pagos mobile money (Orange Money, MTN MoMo) y geolocalización de tiendas.",
@@ -498,14 +494,6 @@
         "Angular": "Para una aplicación de negocio compleja prefiero su enfoque estructurado y tipado: se mantiene en el tiempo.",
         "Laravel": "Conozco bien su ecosistema PHP: maduro, con un ORM expresivo, perfecto para la API.",
         "Supabase": "Los datos médicos son sensibles: auth gestionada y RLS para aislar bien a cada médico."
-      },
-      "hugbot": {
-        "SvelteKit": "Quería una experiencia de chat instantánea: su reactividad fina y los datos de servidor integrados encajan perfectamente.",
-        "Hugging Face": "Me da acceso a los mejores LLM open source (DeepSeek, Qwen, Llama) a través de una API única y económica.",
-        "Supabase": "Persisto las conversaciones y la auth con él: todo llega en tiempo casi real sin backend propio.",
-        "Prisma": "Mantuve un modelo de datos clarísimo: conversaciones, mensajes, ajustes — nada superfluo.",
-        "LangChain": "Lo uso para el RAG: embeddings, recuperación de contexto y orquestación de prompts, sin reinventar la rueda.",
-        "Inngest": "Lo conecté para sincronizar ajustes y notificar, sin bloquear jamás al usuario."
       },
       "fluidio": {
         "Flutter": "No quería escribir dos apps: una sola base de código Dart me da Android y iOS con rendimiento nativo.",
