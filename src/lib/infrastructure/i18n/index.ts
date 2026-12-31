@@ -129,6 +129,15 @@ function getProjectStackDetailsTranslation(projectId: string): { category: strin
 }
 
 /**
+ * Récupère les points techniques marquants d'un projet depuis le dictionnaire.
+ * @param projectId - L'identifiant du projet
+ * @returns Les points techniques traduits ou undefined si non trouvés
+ */
+function getProjectEngineeringTranslation(projectId: string): { title: string; detail: string }[] | undefined {
+    return getProjectData(projectId)?.['engineering'] as { title: string; detail: string }[] | undefined;
+}
+
+/**
  * Récupère les credentials traduits depuis le dictionnaire.
  * @param projectId - L'identifiant du projet
  * @returns Les credentials traduits ou undefined si non trouvé
@@ -183,6 +192,7 @@ export function getTranslatedProject(project: Project): Project {
         longDescription: longDescription || project.longDescription,
         features: features || project.features,
         stackDetails: stackDetails || project.stackDetails,
+        engineering: getProjectEngineeringTranslation(project.id) || project.engineering,
         credentials: translatedCredentials || project.credentials,
         tagJustifications: tagJustifications || project.tagJustifications
     };

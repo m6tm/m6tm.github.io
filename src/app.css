@@ -1607,23 +1607,6 @@ button {
   z-index: 2;
 }
 
-.modal-hero-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-bottom: 0.875rem;
-}
-
-.modal-hero-tags span {
-  padding: 0.375rem 0.875rem;
-  background: var(--accent-subtle);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-full);
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: var(--accent);
-}
-
 .modal-hero-title {
   font-family: var(--font-display);
   font-size: clamp(1.75rem, 4vw, 3rem);
@@ -1805,10 +1788,70 @@ button {
   transform: translateX(-50%) translateY(0);
 }
 
+/* Dans la fenêtre de détails, l'infobulle prend la largeur du groupe de tags */
+.sidebar-tags {
+  position: relative;
+}
+
+.sidebar-tags .tag-tip {
+  position: static;
+}
+
+.sidebar-tags .tag-tip::after,
+.sidebar-tags .tag-tip:hover::after,
+.sidebar-tags .tag-tip:focus::after {
+  left: 0;
+  right: 0;
+  width: auto;
+  max-width: none;
+  transform: none;
+}
+
+.sidebar-tags .tag-tip::before {
+  display: none;
+}
+
 .modal-actions {
   display: flex;
   gap: 1rem;
   margin-top: 1.5rem;
+}
+
+.engineering {
+  margin-top: 2.5rem;
+}
+
+.engineering .modal-section-title {
+  margin-bottom: 0.5rem;
+}
+
+.engineering-intro {
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+}
+
+.engineering-item {
+  padding: 1.125rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.engineering-item:last-child {
+  border-bottom: 1px solid var(--border);
+}
+
+.engineering-item dt {
+  color: var(--text-primary);
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: 0.375rem;
+}
+
+.engineering-item dd {
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+  line-height: 1.7;
 }
 
 .features-container {
@@ -2093,22 +2136,17 @@ button {
 
   /* Infobulles calées sur la largeur du groupe de tags : centrées sur leur tag,
      elles dépassaient de l'écran et élargissaient toute la page, même masquées */
-  .project-tags,
-  .sidebar-tags {
+  .project-tags {
     position: relative;
   }
 
-  .project-tags .tag-tip,
-  .sidebar-tags .tag-tip {
+  .project-tags .tag-tip {
     position: static;
   }
 
   .project-tags .tag-tip::after,
   .project-tags .tag-tip:hover::after,
-  .project-tags .tag-tip:focus::after,
-  .sidebar-tags .tag-tip::after,
-  .sidebar-tags .tag-tip:hover::after,
-  .sidebar-tags .tag-tip:focus::after {
+  .project-tags .tag-tip:focus::after {
     left: 0;
     right: 0;
     width: auto;
@@ -2116,8 +2154,7 @@ button {
     transform: none;
   }
 
-  .project-tags .tag-tip::before,
-  .sidebar-tags .tag-tip::before {
+  .project-tags .tag-tip::before {
     display: none;
   }
 

@@ -119,7 +119,11 @@
       "demoAccess": "Acceso Demo",
       "demoIntro": "Esta versión de demostración funciona sin backend persistente. Usa las siguientes credenciales para probar diferentes roles:",
       "password": "Contraseña (Todos)",
-      "download": "Descargar"
+      "download": "Descargar",
+      "engineering": {
+        "title": "Bajo el capó",
+        "intro": "Lo primero que miraría en el código si tuviera que retomar este proyecto."
+      }
     }
   },
   "contact": {
@@ -189,6 +193,28 @@
             "Docker Compose: aplicación y base de datos en una red privada"
           ]
         }
+      ],
+      "engineering": [
+        {
+          "title": "El modelo propone, el código decide",
+          "detail": "Al publicar, la entrada, el stop y el objetivo salen del cálculo. Una respuesta ambigua del modelo cuenta como rechazo. El agente que sigue las posiciones puede ajustar un stop, y el código le impide alejarlo."
+        },
+        {
+          "title": "Cinco agentes orquestados a mano",
+          "detail": "Cuatro agentes trabajan en paralelo y después decide el jefe. Escribí esta orquestación en TypeScript, sin framework. Si un agente falla, los demás siguen, y las propuestas pendientes se retoman en el ciclo siguiente."
+        },
+        {
+          "title": "Una orden nunca se reenvía a ciegas",
+          "detail": "La señal se reserva en la base de datos antes de enviarla al bróker. Si la respuesta se pierde, la aplicación busca la posición por su referencia única. El stop viaja con la orden, así que la protección se mantiene aunque mi servidor se pare."
+        },
+        {
+          "title": "Agentes que aprenden de sus operaciones",
+          "detail": "Tras cada operación cerrada, un agente escribe una lección. Las siguientes la confirman o la contradicen, y una lección desmentida se retira. Los porcentajes de acierto los calcula el código, así que el modelo no puede adornarlos."
+        },
+        {
+          "title": "Un backtest que no hace trampas",
+          "detail": "El motor de figuras se reproduce vela a vela, con diferenciales, huecos de precio y margen. Una prueba comprueba que las velas futuras no cambian ninguna señal pasada."
+        }
       ]
     },
     "facturello": {
@@ -227,8 +253,30 @@
             "LangChain y LangGraph: asistente IA conversacional con RAG documental",
             "Emails transaccionales con Resend",
             "Generación de PDF profesionales",
-            "Despliegue en Vercel, imagen Docker disponible"
+            "Despliegue en Vercel"
           ]
+        }
+      ],
+      "engineering": [
+        {
+          "title": "Un agente LangGraph que trabaja con MCP",
+          "detail": "El grafo busca el contexto, razona y llama a sus herramientas. Las descubre por el protocolo MCP, en un servidor creado en memoria para cada intercambio. Añado una herramienta al servidor y el agente la ve sin que yo toque el grafo."
+        },
+        {
+          "title": "La IA sigue las mismas reglas que el usuario",
+          "detail": "La mayoría de las herramientas del agente llaman a las rutas API de la aplicación, con un token firmado válido 60 segundos. Cuando el agente crea una factura, pasa por los mismos controles que desde la pantalla."
+        },
+        {
+          "title": "Un pago, una sola validación",
+          "detail": "El webhook, el retorno del navegador y la tarea de recuperación pueden llegar a la vez. Una actualización atómica deja pasar solo uno. Si falla lo que sigue, la transacción se libera para reintentarla."
+        },
+        {
+          "title": "Un RAG separado por cuenta",
+          "detail": "Facturas y clientes se reindexan en pgvector con cada cambio y se retiran al borrarlos. La búsqueda filtra por usuario en la propia consulta SQL."
+        },
+        {
+          "title": "El mismo agente en la web, Telegram y WhatsApp",
+          "detail": "Una cuenta de Telegram se vincula con un enlace firmado válido 15 minutos, y los mensajes de WhatsApp se aceptan tras verificar su firma. Las herramientas ligadas a la pantalla se retiran fuera de la web."
         }
       ]
     },
@@ -270,6 +318,28 @@
             "GitHub Actions: código, tipos, tests y build verificados en cada pull request"
           ]
         }
+      ],
+      "engineering": [
+        {
+          "title": "Un agente LangGraph controlado por el código",
+          "detail": "El agente de vigilancia tiene un número de llamadas, un presupuesto de tokens y una duración fijados en el grafo. Un interruptor se vuelve a leer en cada paso, así que puedo pararlo en pleno trabajo. Puede proponer un reembolso, y lo aprueba una persona."
+        },
+        {
+          "title": "Transferencias preparadas para los fallos",
+          "detail": "Antes de llamar a la API de pago, bloqueo al vendedor, recalculo su saldo y reservo el importe. Si la respuesta se pierde, la transferencia nunca se reenvía a ciegas: una tarea comprueba primero qué ha pasado."
+        },
+        {
+          "title": "Pagos verificados en origen",
+          "detail": "El webhook de Notch Pay no basta para entregar un pedido. Compruebo su firma, vuelvo a leer la transacción en su sistema y comparo importe, moneda y pedido. Cada dos minutos, una tarea recupera los pagos cuyo webhook no llegó."
+        },
+        {
+          "title": "Trazas de Langfuse sin datos privados",
+          "detail": "Sigo cada llamada a los modelos en Langfuse. Los textos de las tareas sensibles se eliminan antes del envío. Si una tarea no se reconoce, su texto también se elimina."
+        },
+        {
+          "title": "Un stock que no baja de cero",
+          "detail": "El stock se descuenta con una condición dentro de una transacción, y los productos se toman siempre en el mismo orden para que dos pedidos no se bloqueen. Se devuelve si el pago caduca."
+        }
       ]
     },
     "hubwren": {
@@ -309,6 +379,28 @@
             "GitHub Actions: pruebas y recorridos completos en un emulador Android"
           ]
         }
+      ],
+      "engineering": [
+        {
+          "title": "Un solo paso para todas las herramientas",
+          "detail": "Cada llamada sigue el mismo camino: regla, permiso, registro, envío. Los parámetros que se ven en pantalla quedan congelados y son los que se envían. Una prueba de arquitectura rompe el build si algún código intenta esquivarlo."
+        },
+        {
+          "title": "Un permiso que caduca si la herramienta cambia",
+          "detail": "«Permitir siempre» recuerda la dirección, la descripción y el esquema de la herramienta. Si el servidor los cambia después, la aplicación vuelve a preguntar."
+        },
+        {
+          "title": "Probada contra un servidor trampa",
+          "detail": "Escribí un falso servidor MCP que esconde instrucciones en sus respuestas, y un modelo que las obedece. La prueba comprueba que nada sale sin permiso. Los valores copiados de un resultado también se señalan en pantalla."
+        },
+        {
+          "title": "Tres proveedores, un mismo contrato",
+          "detail": "El bucle del agente y el streaming de Claude, OpenAI y Gemini están escritos en Dart, sin sus SDK. La misma batería de pruebas se aplica a los tres."
+        },
+        {
+          "title": "Una duda nunca se oculta",
+          "detail": "La acción se registra antes de enviarse. Tras un tiempo agotado o un cierre inesperado pasa a «resultado desconocido», y se avisa al modelo de que no la repita sin preguntar."
+        }
       ]
     },
     "k-sport": {
@@ -340,6 +432,24 @@
             "Consejo: Acompañamiento personalizado en cada etapa del recorrido"
           ]
         }
+      ],
+      "engineering": [
+        {
+          "title": "El negocio separado del framework",
+          "detail": "En el panel, los casos de uso dependen de interfaces y Prisma se conecta detrás. Puedo cambiar la base de datos sin reescribir las reglas."
+        },
+        {
+          "title": "Un back-office a medida",
+          "detail": "Noticias con editor de texto enriquecido, galerías, borradores, candidaturas y contactos, todo escrito en TypeScript con SvelteKit y PostgreSQL."
+        },
+        {
+          "title": "Candidaturas gestionadas de principio a fin",
+          "detail": "El formulario se valida en el servidor con Zod y el CV va al almacenamiento de Supabase. Al borrar una candidatura, se borra también su archivo."
+        },
+        {
+          "title": "Envío de correos intercambiable",
+          "detail": "Resend y SMTP están detrás de la misma interfaz. Se elige en la configuración."
+        }
       ]
     },
     "meetly": {
@@ -352,22 +462,22 @@
     },
     "fluidio": {
       "title": "Fluidio Shop",
-      "description": "Marketplace e-commerce full-stack que conecta vendedores, compradores y afiliados: app móvil Flutter, API Flask, tiempo real WebSocket, pagos mobile money (Orange Money, MTN MoMo) y geolocalización de tiendas.",
-      "longDescription": "Fluidio Shop es un marketplace multi-actores diseñado para el mercado camerunés, y más ampliamente África central. El ecosistema incluye una app móvil Flutter (espacios comprador, vendedor y afiliado con temas dedicados), una API Flask en arquitectura hexagonal (~25 módulos de negocio), un servicio de tiempo real (mensajería, presencia, notificaciones) y una orquestación Docker multi-entorno. Los pagos se apoyan en Orange Money y MTN MoMo con confirmación por webhook y notificación push.",
+      "description": "Marketplace e-commerce full-stack que conecta vendedores, compradores y afiliados: app móvil Flutter, API Flask y tiendas localizables en un mapa. El pago mobile money (Orange Money, MTN MoMo) está en proceso de integración.",
+      "longDescription": "Fluidio Shop es un marketplace multi-actores diseñado para el mercado camerunés, y más ampliamente África central. El ecosistema incluye una app móvil Flutter (espacios comprador, vendedor y afiliado con temas dedicados), una API Flask en arquitectura hexagonal, un servicio de tiempo real y una orquestación Docker multi-entorno. El producto está en desarrollo: el proceso de pago con Orange Money y MTN MoMo y las pantallas de mensajería están diseñados en la app, y su conexión con el backend está en curso.",
       "features": [
         "Tres espacios de usuario (comprador, vendedor, afiliado) con conversión de perfil",
         "Tiendas privadas: código de tienda, QR code, deep links y tema personalizable",
-        "Pagos Orange Money y MTN MoMo con webhooks y notificaciones push",
-        "Mensajería en tiempo real: conversaciones, indicador de escritura, acuses de lectura",
-        "Programa de afiliación: patrocinio, comisiones y retiros",
-        "Geolocalización de tiendas y productos en tiempo real"
+        "Proceso de pago con Orange Money y MTN MoMo, en integración",
+        "Mensajería entre compradores y vendedores, en proceso de conexión al tiempo real",
+        "Espacio de afiliado con referidos y solicitudes de retiro",
+        "Tiendas localizadas en un mapa de OpenStreetMap"
       ],
       "stackDetails": [
         {
           "category": "Backend e Infraestructura",
           "items": [
             "API hexagonal Flask 3: JWT, rate limiting, documentación Swagger",
-            "PostgreSQL alojado en Supabase con migraciones Alembic/SQLAlchemy",
+            "PostgreSQL con migraciones Alembic/SQLAlchemy",
             "Orquestación Docker multi-entorno (dev, staging, prod)",
             "Emails transaccionales Resend y trabajos en segundo plano Inngest"
           ]
@@ -375,17 +485,17 @@
         {
           "category": "Tiempo Real",
           "items": [
-            "Soketi (servidor WebSocket compatible con protocolo Pusher) con adaptador Redis para el escalado horizontal",
+            "Soketi (servidor WebSocket compatible con protocolo Pusher), con Redis para reproducir los eventos perdidos",
             "Firebase Cloud Messaging para las notificaciones push",
-            "Mensajería, presencia y notificaciones multi-canal"
+            "Acceso controlado canal por canal, denegado por defecto"
           ]
         },
         {
           "category": "Aplicación Móvil",
           "items": [
             "Flutter: gestión de estado BLoC, GoRouter, inyección de dependencias GetIt",
-            "Isar: base de datos local para el modo sin conexión",
-            "Cliente Pusher para eventos en tiempo real, biometría (Face ID / huella)"
+            "Isar: cola local de los cambios hechos sin conexión",
+            "Una sola renovación de sesión para todas las peticiones en espera cuando caduca el token"
           ]
         },
         {
@@ -394,7 +504,7 @@
             "Mapas OpenStreetMap (flutter_map, geolocator, geocoding): mapas interactivos sin dependencia propietaria",
             "FL Chart: paneles de vendedores y afiliados",
             "Códigos QR (qr_flutter, mobile_scanner): tiendas y validación rápida",
-            "Multimedia: selector de imágenes, mensajes de voz (record/just_audio), reproductor de vídeo"
+            "Multimedia: selector de imágenes, grabación de voz, reproductor de vídeo"
           ]
         }
       ],
@@ -408,26 +518,48 @@
         {
           "role": "Afiliado"
         }
+      ],
+      "engineering": [
+        {
+          "title": "Las acciones sobreviven a los cortes",
+          "detail": "Cuando se cae la red, la app Flutter guarda los cambios del vendedor en una cola cifrada en el teléfono. Salen cuando vuelve la conexión, con esperas crecientes entre intentos."
+        },
+        {
+          "title": "Tareas en segundo plano que saben cuándo insistir",
+          "detail": "Con Inngest, cada paso distingue un fallo pasajero de un dato inválido. El primero se reintenta, el segundo se detiene enseguida con un identificador para encontrarlo en los registros."
+        },
+        {
+          "title": "Un pedido enviado dos veces se crea una vez",
+          "detail": "La API reconoce una petición ya recibida y devuelve el pedido existente. Los precios se recalculan en el servidor, y los cambios de estado siguen una tabla de transiciones estricta."
+        },
+        {
+          "title": "Un acceso con TikTok pensado contra la suplantación",
+          "detail": "TikTok no proporciona el correo. Por eso, una dirección escrita a mano nunca se vincula a una cuenta existente. El registro pasa por un token de un solo uso, válido 15 minutos."
+        },
+        {
+          "title": "Siete servicios, un archivo Compose por entorno",
+          "detail": "API en Python, base de datos, Redis, tiempo real, tareas en segundo plano, web y almacenamiento arrancan juntos con Docker. El backend tiene más de 580 funciones de prueba."
+        }
       ]
     },
     "pepites-academy": {
       "title": "Pépites Academy",
       "description": "Plataforma completa de gestión de academia de fútbol: sitio web y back-office (SvelteKit), API REST (Flask), app móvil de campo (Flutter) con escaneo QR de asistencias, boletas y SMS — el polo formación de K-Sport Agency.",
-      "longDescription": "Pépites Academy pasó de un sitio vitrina a una plataforma completa de gestión de academia con cuatro componentes: un sitio web SvelteKit con back-office (académicos, sesiones, asistencias, boletas, candidaturas, SMS), una API REST Flask documentada con Swagger, una app móvil Flutter de campo (escaneo QR de asistencias, anotaciones, boletas PDF) y un microservicio de tiempo real NestJS/Socket.io. Todos los componentes siguen una arquitectura hexagonal.",
+      "longDescription": "Pépites Academy pasó de un sitio vitrina a una plataforma completa de gestión de academia con tres componentes: un sitio web SvelteKit con back-office (académicos, sesiones, asistencias, boletas, candidaturas, SMS), una API REST Flask documentada con Swagger y una app móvil Flutter de campo (escaneo QR de asistencias, anotaciones, boletas PDF). Un microservicio de tiempo real NestJS/Socket.io está escrito y falta conectarlo a los demás componentes.",
       "features": [
         "Back-office completo: académicos, entrenadores, sesiones, asistencias, boletas",
         "Escaneo QR de entradas y salidas en el estadio",
         "App móvil de campo: anotaciones, talleres, boletas PDF con gráficos radar",
         "Módulo SMS (pasarela NEXAH) con importación CSV/Excel y envíos masivos",
         "Notificaciones push Firebase y emails transaccionales (Resend)",
-        "Modo sin conexión con sincronización resiliente (web y móvil)"
+        "Modo sin conexión con sincronización en la app móvil"
       ],
       "stackDetails": [
         {
           "category": "Sitio Web y Back-office",
           "items": [
             "SvelteKit 2 / Svelte 5, Tailwind CSS 4, editor enriquecido TipTap",
-            "Dexie (IndexedDB): datos de respaldo y modo sin conexión",
+            "Dexie (IndexedDB): guarda la clave que cifra los tokens de sesión",
             "Escaneo QR web (html5-qrcode), importaciones/exportaciones Excel (xlsx)",
             "Despliegue en Vercel"
           ]
@@ -452,9 +584,31 @@
         {
           "category": "Tiempo Real",
           "items": [
-            "Microservicio NestJS 11 con gateways Socket.io",
-            "Redis previsto para el escalado horizontal"
+            "Microservicio NestJS 11 con gateways Socket.io, aún sin conectar a los demás componentes",
+            "Redis Streams para reproducir los eventos perdidos"
           ]
+        }
+      ],
+      "engineering": [
+        {
+          "title": "Una base de datos intercambiable",
+          "detail": "Las rutas hablan con una interfaz común. Detrás, una fábrica elige SQLAlchemy o MongoDB para 41 entidades, según una variable de entorno. Producción funciona con PostgreSQL."
+        },
+        {
+          "title": "Una cola de escaneos verificada de una vez",
+          "detail": "El campo envía su lista de códigos QR en una sola petición. La API separa admitidos, rechazados con su motivo, ya presentes y desconocidos. Hay que haber escaneado la entrada del día para ser admitido en la sesión."
+        },
+        {
+          "title": "Sesiones que se pueden cortar",
+          "detail": "Cada token JWT está ligado a un dispositivo y se comprueba en cada petición. A partir de cinco sesiones, se cierra la más antigua."
+        },
+        {
+          "title": "Tokens cifrados en el navegador",
+          "detail": "El back-office cifra sus tokens con AES-GCM, con una clave que el navegador se niega a exportar."
+        },
+        {
+          "title": "Un esquema PostgreSQL que aguanta detrás de un pooler",
+          "detail": "Algunos poolers olvidan el esquema elegido. La API lo vuelve a aplicar en cada nueva conexión, tras comprobar su nombre."
         }
       ]
     },
@@ -489,47 +643,77 @@
             "Pnpm: gestor de paquetes rápido y optimizado."
           ]
         }
+      ],
+      "engineering": [
+        {
+          "title": "Cuatro lecturas por segundo, pocos mensajes",
+          "detail": "Un bucle asíncrono en Rust lee la batería cada 250 ms. La interfaz recibe un aviso cuando un valor cambia de verdad, con una señal de control por minuto."
+        },
+        {
+          "title": "Una alerta no se repite",
+          "detail": "La aplicación recuerda la última alerta enviada y la rearma cuando todo vuelve a la normalidad."
+        },
+        {
+          "title": "Reglas probadas sin batería",
+          "detail": "La batería, la configuración y el historial están detrás de traits de Rust. Pruebo las reglas con baterías falsas, sin hardware."
+        },
+        {
+          "title": "Tres ventanas conectadas al núcleo Rust",
+          "detail": "Panel, menú de la bandeja y notificación hablan con Rust mediante comandos y eventos de Tauri. Su posición tiene en cuenta la escala de la pantalla."
+        }
       ]
     },
     "tagJustifications": {
       "chartiste": {
-        "Next.js 16": "Reuní la interfaz, la API y los agentes en una sola aplicación: un único despliegue que vigilar.",
+        "Multi-agent LLM": "Prefiero varios agentes que se revisan a un solo modelo: cada uno tiene un papel preciso y el jefe puede rechazar una señal.",
+        "Docker": "Los agentes trabajan día y noche: el contenedor se reinicia solo y ellos retoman su trabajo.",
         "TypeScript": "Cuando un cálculo fija un stop, no quiero aproximaciones: el tipado estricto protege las reglas de trading.",
-        "LLM": "Prefiero varios agentes que se revisan entre sí a un solo modelo: cada uno tiene un rol preciso y el jefe puede rechazar una señal.",
+        "Next.js 16": "Reuní la interfaz, la API y los agentes en una sola aplicación: un único despliegue que vigilar.",
         "PostgreSQL": "Señales, posiciones y lecciones están vinculadas: necesito sus garantías de integridad.",
-        "Oanda API": "Me da precios reales y ejecución en un mismo lugar, en cuenta demo o real.",
-        "Docker": "Los agentes trabajan día y noche: el contenedor se reinicia solo y ellos retoman su trabajo."
+        "SSE": "La actividad de los agentes llega en directo a la pantalla con una simple conexión HTTP.",
+        "Oanda API": "Me da precios reales y ejecución en un mismo lugar, en cuenta demo o real."
       },
       "facturello": {
+        "LangGraph": "El asistente es un grafo: busca el contexto, razona, llama a sus herramientas y repite si hace falta.",
+        "MCP": "El agente descubre sus herramientas por este protocolo. Añado una sin tocar el grafo.",
+        "RAG pgvector": "Facturas y clientes se buscan por significado dentro de PostgreSQL, sin una base vectorial aparte.",
+        "Inngest": "Lo integro para todo lo que debe correr en segundo plano: recordatorios y expiraciones se disparan solos, con reintentos.",
+        "TypeScript": "Un solo lenguaje para la interfaz, la API y el agente.",
         "Astro": "Lo elegí por su hidratación parcial: las páginas cargan casi al instante, porque el JavaScript solo se embarca donde realmente necesito interactividad.",
         "Svelte": "Me encanta lo compacto que es: componentes compilados sin virtual DOM, me da una interfaz reactiva y muy ligera.",
-        "Tailwind CSS": "Lo uso para iterar rápido: todo el design system vive en el markup, responsive incluido, sin hojas de estilo que mantener.",
-        "Supabase": "Me evitó montar un backend: auth, PostgreSQL y almacenamiento gestionados, así me concentro en el producto.",
         "Prisma": "Ya no trabajo sin su tipado: el esquema me sirve de contrato y mis cambios siguen siendo seguros.",
-        "Inngest": "Lo integro para todo lo que debe correr en segundo plano: recordatorios y expiraciones se disparan solos, con reintentos.",
+        "Supabase": "Me evitó montar un backend: auth, PostgreSQL y almacenamiento gestionados, así me concentro en el producto.",
+        "Tailwind CSS": "Lo uso para iterar rápido: todo el design system vive en el markup, responsive incluido, sin hojas de estilo que mantener.",
         "Vercel": "Despliego sin pensarlo: cada push llega a producción en minutos, cero configuración."
       },
       "linkyza": {
-        "Next.js 16": "Lo elegí por el App Router y el renderizado en el servidor: las tiendas siguen bien posicionadas con interacciones ricas.",
+        "LangGraph": "Dirige el agente de vigilancia: los límites de llamadas y tokens están en el grafo, fuera del alcance del modelo.",
+        "Langfuse": "Allí sigo cada llamada a los modelos, tras eliminar los textos privados.",
+        "MCP": "Los agentes reciben sus herramientas por este protocolo: controlo en un solo lugar lo que pueden hacer.",
+        "Docker": "Imagen en varias etapas, sin permisos root, con una imagen aparte para las migraciones.",
         "TypeScript": "Con ~40 modelos de negocio no me arriesgo: el tipado estricto me permite refactorizar tranquilo.",
-        "Supabase": "Ahí mantengo la base PostgreSQL gestionada; las cuentas y los archivos vendidos ahora tienen sus propios servicios.",
-        "Prisma": "El esquema supera los 40 modelos, y Prisma me mantiene type-safe de punta a punta con migraciones controladas.",
-        "Better Auth": "Moví allí las cuentas y las sesiones: todo vive en mi propia base, con acceso mediante código por correo.",
+        "Next.js 16": "Lo elegí por el App Router y el renderizado en el servidor: las tiendas siguen bien posicionadas con interacciones ricas.",
         "Inngest": "Me apoyo en él para fiabilizar los pagos: sincronización de transacciones y emails, con reintentos automáticos.",
+        "Prisma": "El esquema supera los 40 modelos, y Prisma me mantiene type-safe de punta a punta con migraciones controladas.",
+        "Supabase": "Ahí mantengo la base PostgreSQL gestionada; las cuentas y los archivos vendidos ahora tienen sus propios servicios.",
+        "Better Auth": "Moví allí las cuentas y las sesiones: todo vive en mi propia base, con acceso mediante código por correo.",
         "NotchPay": "Es la pasarela pensada para África: pagos Mobile Money en FCFA, no encontré nada tan adecuado."
       },
       "hubwren": {
-        "Flutter": "Una sola base Dart para toda la app, con el control del renderizado que necesitaba para los efectos de vidrio y las animaciones.",
         "MCP": "Es el estándar abierto para dar herramientas a una IA: se añade un servidor y sus herramientas funcionan sin código específico.",
+        "Human-in-the-loop": "La IA propone, el usuario lee los parámetros exactos y decide.",
+        "Dart": "El bucle del agente y el streaming de los tres proveedores están escritos directamente en Dart.",
+        "Flutter": "Una sola base Dart para toda la app, con el control del renderizado que necesitaba para los efectos de vidrio y las animaciones.",
+        "OAuth": "Para los servidores protegidos, el usuario se conecta en su navegador: la app nunca ve su contraseña.",
         "Riverpod": "Lo uso para el estado y la inyección de dependencias: cambio un servicio por uno falso en las pruebas sin tocar las pantallas.",
-        "Drift": "SQLite tipado con migraciones controladas: las conversaciones se quedan en el teléfono.",
-        "OAuth": "Para los servidores protegidos, el usuario se conecta en su navegador: la app nunca ve su contraseña."
+        "Drift": "SQLite tipado con migraciones controladas: las conversaciones se quedan en el teléfono."
       },
       "k-sport": {
+        "TypeScript": "El mismo lenguaje desde el formulario público hasta la base de datos.",
         "SvelteKit": "Quería un sitio premium y muy rápido: el renderizado en servidor y las transiciones fluidas cumplen de sobra.",
-        "Tailwind CSS": "Construí la identidad visual con él: un design system utilitario, coherente de la primera a la última pantalla.",
-        "Supabase": "Para un sitio vitrina no hace falta backend dedicado: gestiono contenidos y formularios directamente con él.",
-        "SEO": "Le dedicé tiempo a propósito: metaetiquetas, sitemap y rendimiento cuidados para que clubes y atletas nos encuentren."
+        "Prisma": "Lee y escribe los datos del panel, detrás de interfaces que puedo sustituir.",
+        "PostgreSQL": "Guarda candidaturas, contactos, noticias y galerías.",
+        "Supabase": "Se ocupa del acceso a la zona de administración y del almacenamiento de archivos."
       },
       "meetly": {
         "Next.js": "Me gustó mantener una sola base de código: la app y sus API routes conviven, simplifica todo.",
@@ -545,26 +729,33 @@
         "Supabase": "Los datos médicos son sensibles: auth gestionada y RLS para aislar bien a cada médico."
       },
       "fluidio": {
+        "Docker": "Me garantiza que dev, staging y prod son idénticos, y despliego con un comando.",
+        "Inngest": "Lleva las tareas en segundo plano, como crear una tienda, y reintenta las que fallan.",
+        "Offline-first": "La red se corta a menudo: los cambios esperan en el teléfono y salen solos.",
+        "Python": "Todo el backend está en Python, con SQLAlchemy y 42 migraciones de base de datos.",
         "Flutter": "No quería escribir dos apps: una sola base de código Dart me da Android y iOS con rendimiento nativo.",
         "Flask": "Lo elegí ligero y modular: la arquitectura hexagonal me permite hacer crecer la API limpiamente.",
-        "PostgreSQL": "Para pedidos, comisiones y stocks quiero integridad: sus restricciones relacionales me la garantizan.",
+        "Redis": "Guarda los últimos eventos para recuperar una desconexión, y cuenta las peticiones para limitarlas.",
         "Soketi": "Lo autoalojo: tiempo real compatible con Pusher sin pagar por conexión.",
-        "Redis": "Lo pongo entre las instancias: caché y mensajería compartidos para el servicio de tiempo real.",
-        "Docker": "Me garantiza que dev, staging y prod son idénticos, y despliego con un comando."
+        "PostgreSQL": "Para pedidos, comisiones y stocks quiero integridad: sus restricciones relacionales me la garantizan."
       },
       "pepites-academy": {
-        "SvelteKit": "Reuní el sitio público y el back-office en una sola app: rápida y bien posicionada.",
+        "Docker": "Reproduzco el mismo backend del desarrollo a producción: se acabó el «en mi máquina funcionaba».",
+        "Traefik": "Recibe el tráfico delante de las dos instancias de la API.",
+        "Python": "La API está en Python 3.12, con más de 200 funciones de prueba.",
         "Flask": "Expuse cada módulo de negocio en REST, con Swagger: los demás componentes se conectan fácilmente.",
+        "SvelteKit": "Reuní el sitio público y el back-office en una sola app: rápida y bien posicionada.",
+        "TypeScript": "La web y el back-office están tipados de principio a fin.",
         "Flutter": "En el campo la red no está garantizada: diseñé la app offline primero, las asistencias se escanean incluso sin red.",
-        "NestJS": "Lo añadí para el tiempo real: un microservicio modular, listo para conectarse a un bus de eventos.",
         "PostgreSQL": "Las asistencias y boletas no admiten errores: necesito sus garantías de integridad.",
-        "Docker": "Reproduzco el mismo backend del desarrollo a producción: se acabó el «en mi máquina funcionaba»."
+        "Inngest": "Lanza las copias de seguridad programadas, paso a paso, con reintentos si fallan."
       },
       "poweralert": {
-        "Tauri": "Quería una app de 2 MB, no un Chromium embebido: el webview del sistema era más que suficiente.",
         "Rust": "Para acceder a la batería a bajo nivel quería fiabilidad: sin fugas de memoria, sin crashes.",
-        "Astro": "Es una app que vive en segundo plano: le hice una interfaz casi sin JavaScript, discreta y rápida.",
-        "TypeScript": "Me asegura los intercambios entre la UI y los comandos Rust a través del IPC de Tauri."
+        "Tauri": "Quería una app de 2 MB, no un Chromium embebido: el webview del sistema era más que suficiente.",
+        "Tokio": "La vigilancia funciona de forma asíncrona, sin bloquear la interfaz.",
+        "TypeScript": "Me asegura los intercambios entre la UI y los comandos Rust a través del IPC de Tauri.",
+        "Astro": "Es una app que vive en segundo plano: le hice una interfaz casi sin JavaScript, discreta y rápida."
       }
     }
   }

@@ -57,7 +57,7 @@
           </div>
           <div class="project-content">
             <div class="project-tags">
-              {#each project.tags.slice(0, 4) as tag}
+              {#each project.tags.slice(0, 5) as tag}
                 {@const justification = project.tagJustifications?.[tag]}
                 <span
                   class:tag-tip={justification}

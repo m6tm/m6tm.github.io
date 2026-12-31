@@ -52,11 +52,6 @@
         <img src={project.image} alt={project.title} class="modal-hero-img" />
         <div class="modal-hero-overlay"></div>
         <div class="modal-hero-content">
-          <div class="modal-hero-tags">
-            {#each project.tags as tag}
-              <span>{tag}</span>
-            {/each}
-          </div>
           <h2 class="modal-hero-title">{project.title}</h2>
         </div>
       </div>
@@ -69,6 +64,22 @@
             <div class="modal-description">
               <p>{project.longDescription || project.description}</p>
             </div>
+
+            <!-- Choix techniques marquants -->
+            {#if project.engineering && project.engineering.length > 0}
+              <section class="engineering">
+                <h3 class="modal-section-title">{$_("projects.modal.engineering.title")}</h3>
+                <p class="engineering-intro">{$_("projects.modal.engineering.intro")}</p>
+                <dl class="engineering-list">
+                  {#each project.engineering as point}
+                    <div class="engineering-item">
+                      <dt>{point.title}</dt>
+                      <dd>{point.detail}</dd>
+                    </div>
+                  {/each}
+                </dl>
+              </section>
+            {/if}
 
             <!-- Points clés / Caractéristiques -->
             {#if project.features && project.features.length > 0}
@@ -170,7 +181,7 @@
                       <span class="stack-dot"></span>
                       <span>
                         {#if item.includes(":")}
-                          <strong>{item.split(":")[0]}:</strong>{item.split(":")[1]}
+                          <strong>{item.split(":")[0]}:</strong>{item.slice(item.indexOf(":") + 1)}
                         {:else}
                           {item}
                         {/if}
