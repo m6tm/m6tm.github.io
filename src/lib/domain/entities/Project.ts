@@ -12,6 +12,8 @@ export interface Project {
     isPrivate?: boolean;
     featured?: boolean;
     gallery?: { type: 'image' | 'video', src: string }[];
+    /** Format des vignettes de la galerie : vertical par défaut, paysage pour les captures d'écran larges. */
+    galleryLayout?: 'portrait' | 'landscape';
     features?: string[];
     longDescription?: string;
     stackDetails?: { category: string, items: string[] }[];

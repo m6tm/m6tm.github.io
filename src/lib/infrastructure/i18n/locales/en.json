@@ -150,6 +150,47 @@
     "rights": "All rights reserved."
   },
   "projectData": {
+    "chartiste": {
+      "title": "Chartiste - Trading signals by AI agents",
+      "description": "Trading app where five AI agents read charts and economic news, then publish buy and sell signals on Forex and gold, each with an entry, a stop and a target.",
+      "longDescription": "Chartiste detects chart patterns (double tops, triangles, wedges, channels...) on Oanda prices, then has them reviewed by a team of AI agents. The technical agent assesses the breakout, the macro agent reads the news, the chief decides whether to publish, a management agent follows open signals and a journal agent draws lessons from every trade. The initial entry, stop and target always come from the computation, never from the model. Automatic trading is off by default. The application is built on Next.js 16, TypeScript and PostgreSQL.",
+      "features": [
+        "Five specialized AI agents, followed live step by step",
+        "Chart pattern detection on 8 markets, every 5 minutes",
+        "Complete signals with entry, stop, target and ratio",
+        "Candle-by-candle backtesting with historical spreads",
+        "Optional automatic trading on the user's own Oanda account",
+        "Automatic journal whose lessons are passed on to the agents",
+        "Push and Telegram alerts, passkey sign-in"
+      ],
+      "stackDetails": [
+        {
+          "category": "AI Agents",
+          "items": [
+            "Orchestration: five agents with separate roles, only the chief can publish a signal",
+            "Choice of providers: Anthropic, OpenAI or DeepSeek, with the user's own key",
+            "Guardrails: price levels computed by code and a daily call quota"
+          ]
+        },
+        {
+          "category": "Application & Data",
+          "items": [
+            "Next.js 16 & React 19: UI and API in a single TypeScript application",
+            "PostgreSQL: signals, journal, lessons and settings",
+            "Server-Sent Events: agent activity streamed live",
+            "Lightweight Charts: candles, agent drawings and signal levels"
+          ]
+        },
+        {
+          "category": "Security & Deployment",
+          "items": [
+            "WebAuthn passkeys: passwordless sign-in",
+            "AES-256-GCM: encryption of Oanda and AI keys",
+            "Docker Compose: application and database on a private network"
+          ]
+        }
+      ]
+    },
     "facturello": {
       "title": "Facturello - Simplified invoicing for freelancers",
       "description": "Invoicing micro-SaaS for freelancers and solopreneurs: elegant invoices, online payments through multiple providers (NotchPay, KPay, PayPal), automatic reminders and a built-in AI assistant to manage your entire business in one place.",
@@ -451,6 +492,14 @@
       ]
     },
     "tagJustifications": {
+      "chartiste": {
+        "Next.js 16": "I brought the UI, the API and the agents together in one application: a single deployment to watch.",
+        "TypeScript": "When a computation sets a stop, I want no guesswork: strict typing secures the trading rules.",
+        "LLM": "I prefer several agents reviewing each other to a single model: each has a precise role and the chief can reject a signal.",
+        "PostgreSQL": "Signals, positions and lessons are all linked: I need its integrity guarantees.",
+        "Oanda API": "It gives me real prices and execution in one place, on a demo or live account.",
+        "Docker": "The agents run day and night: the container restarts on its own and they pick up where they left off."
+      },
       "facturello": {
         "Astro": "I picked it for partial hydration: pages load almost instantly, because JavaScript ships only where I actually need interactivity.",
         "Svelte": "I love how compact it is: compiled components with no virtual DOM give me a reactive, lightweight UI.",

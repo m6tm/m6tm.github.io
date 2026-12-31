@@ -7,6 +7,61 @@ import type { ProjectRepository } from '../../domain/repositories/ProjectReposit
 export class StaticProjectRepository implements ProjectRepository {
     private projects: Project[] = [
         {
+            id: 'linkyza',
+            title: 'Linkyza - Boutique en ligne en un seul lien',
+            description: "Plateforme de vente en ligne pensée pour l'Afrique : chaque vendeur partage sa boutique par un lien ou un QR code, y vend e-books, formations et services, et ses clients paient en FCFA avec Notch Pay, sans créer de compte.",
+            image: '/projects/linkyza.png',
+            tags: ['Next.js 16', 'TypeScript', 'Supabase', 'Prisma', 'Better Auth', 'Inngest', 'NotchPay'],
+            tagJustifications: {
+                'Next.js 16': "Je l'ai pris pour l'App Router et le rendu serveur : les boutiques restent bien référencées tout en offrant des interactions riches.",
+                'TypeScript': "Avec ~40 modèles métier, je ne prends pas de risque : le typage strict me permet de refactoriser l'esprit tranquille.",
+                'Supabase': "J'y garde la base PostgreSQL managée ; les comptes et les fichiers vendus ont maintenant leurs propres services.",
+                'Prisma': "Le schéma dépasse 40 modèles, et Prisma me garde type-safe de bout en bout avec des migrations maîtrisées.",
+                'Better Auth': "J'y ai déplacé les comptes et les sessions : tout vit dans ma propre base, avec la connexion par code reçu par e-mail.",
+                'Inngest': "Je m'en sers pour fiabiliser les paiements : synchronisation des transactions et emails, avec retries automatiques.",
+                'NotchPay': "C'est la passerelle pensée pour l'Afrique : paiements Mobile Money en FCFA, je n'ai rien trouvé d'aussi adapté."
+            },
+            demoUrl: 'https://linkyza.store',
+            featured: true,
+            isPrivate: true,
+            features: [
+                "Boutique à l'adresse du vendeur, partagée par un lien ou un QR code",
+                "Produits numériques, formations vidéo en modules, services et articles physiques avec stock",
+                "Achat sans compte, payé en FCFA avec Notch Pay et vérifié avant la livraison",
+                "Téléchargement réservé à l'acheteur et suivi de chaque commande",
+                "Espace vendeur : ventes sur 7, 30 ou 90 jours, fichier clients et export CSV",
+                "Connexion par mot de passe ou code reçu par e-mail, et contrôle des appareils connectés",
+                "Application installable sur téléphone et ordinateur"
+            ],
+            longDescription: "Linkyza donne à chaque vendeur une boutique en ligne qui tient dans un lien. Il y vend des produits numériques, des formations vidéo, des services et des articles physiques, sans abonnement : seule une commission est retenue sur les ventes payées. Ses clients ouvrent le lien, paient en FCFA avec Notch Pay sans créer de compte, puis retrouvent leur achat avec un code reçu par e-mail. Chaque paiement est vérifié avant la livraison, et le vendeur suit ses commandes, ses clients et ses revenus depuis son espace. L'application repose sur Next.js 16 et TypeScript, avec PostgreSQL et Prisma (plus de 40 modèles métier) pour les données, Better Auth pour les comptes et Inngest pour les tâches de fond. Le site est en ligne et le produit est toujours en développement.",
+            stackDetails: [
+                {
+                    category: "Frontend",
+                    items: [
+                        "Next.js 16 et React 19 : App Router et pages publiques rendues par le serveur pour le référencement",
+                        "TypeScript : typage strict sur l'ensemble du code",
+                        "Tailwind CSS 4 et TanStack Query : interface et accès aux données"
+                    ]
+                },
+                {
+                    category: "Données & Paiements",
+                    items: [
+                        "Supabase et Prisma 7 : PostgreSQL managé, plus de 40 modèles métier",
+                        "Better Auth : comptes, sessions et codes de connexion par e-mail",
+                        "Backblaze B2 : stockage privé des fichiers vendus, avec liens temporaires",
+                        "Notch Pay : paiements en FCFA, confirmés par webhook et relecture des transactions"
+                    ]
+                },
+                {
+                    category: "Automatisation & Qualité",
+                    items: [
+                        "Inngest : synchronisation des transactions, emails et reprises sur échec",
+                        "GitHub Actions : code, types, tests et build vérifiés à chaque pull request"
+                    ]
+                }
+            ]
+        },
+        {
             id: 'facturello',
             title: 'Facturello - Facturation simplifiée pour freelances',
             description: "Micro-SaaS de facturation pour freelances et solopreneurs : factures élégantes, paiements en ligne multi-providers (NotchPay, KPay, PayPal), relances automatiques et assistant IA intégré pour gérer toute son activité en un seul endroit.",
@@ -23,7 +78,6 @@ export class StaticProjectRepository implements ProjectRepository {
             },
             demoUrl: 'https://facturello.work',
             isPrivate: true,
-            featured: true,
             features: [
                 "Création de factures professionnelles en 60 secondes",
                 "Paiements en ligne multi-providers (NotchPay, KPay, PayPal) avec webhooks et déduplication des transactions",
@@ -63,55 +117,68 @@ export class StaticProjectRepository implements ProjectRepository {
             ]
         },
         {
-            id: 'linkyza',
-            title: 'Linkyza - Boutique en ligne en un seul lien',
-            description: "Plateforme de vente en ligne pensée pour l'Afrique : chaque vendeur partage sa boutique par un lien ou un QR code, y vend e-books, formations et services, et ses clients paient en FCFA avec Notch Pay, sans créer de compte.",
-            image: '/projects/linkyza.png',
-            tags: ['Next.js 16', 'TypeScript', 'Supabase', 'Prisma', 'Better Auth', 'Inngest', 'NotchPay'],
+            id: 'chartiste',
+            title: 'Chartiste - Signaux de trading par agents IA',
+            description: "Application de trading où cinq agents IA lisent les graphiques et l'actualité économique, puis publient des signaux d'achat et de vente sur le Forex et l'or, avec entrée, stop et objectif.",
+            image: '/projects/chartiste/miniature.webp',
+            tags: ['Next.js 16', 'TypeScript', 'LLM', 'PostgreSQL', 'Oanda API', 'Docker'],
             tagJustifications: {
-                'Next.js 16': "Je l'ai pris pour l'App Router et le rendu serveur : les boutiques restent bien référencées tout en offrant des interactions riches.",
-                'TypeScript': "Avec ~40 modèles métier, je ne prends pas de risque : le typage strict me permet de refactoriser l'esprit tranquille.",
-                'Supabase': "J'y garde la base PostgreSQL managée ; les comptes et les fichiers vendus ont maintenant leurs propres services.",
-                'Prisma': "Le schéma dépasse 40 modèles, et Prisma me garde type-safe de bout en bout avec des migrations maîtrisées.",
-                'Better Auth': "J'y ai déplacé les comptes et les sessions : tout vit dans ma propre base, avec la connexion par code reçu par e-mail.",
-                'Inngest': "Je m'en sers pour fiabiliser les paiements : synchronisation des transactions et emails, avec retries automatiques.",
-                'NotchPay': "C'est la passerelle pensée pour l'Afrique : paiements Mobile Money en FCFA, je n'ai rien trouvé d'aussi adapté."
+                'Next.js 16': "J'ai réuni l'interface, l'API et les agents dans une seule application : un seul déploiement à surveiller.",
+                'TypeScript': "Quand un calcul fixe un stop, je ne veux pas d'approximation : le typage strict sécurise les règles de trading.",
+                'LLM': "Je préfère plusieurs agents qui se relisent à un seul modèle : chacun a un rôle précis et le chef peut refuser un signal.",
+                'PostgreSQL': "Signaux, positions et leçons sont liés entre eux : j'ai besoin de ses garanties d'intégrité.",
+                'Oanda API': "Elle me donne de vrais prix et l'exécution au même endroit, sur compte démo ou réel.",
+                'Docker': "Les agents tournent jour et nuit : le conteneur redémarre seul et ils reprennent leur travail."
             },
-            demoUrl: 'https://linkyza.store',
+            gallery: [
+                { type: 'image', src: '/projects/chartiste/accueil.webp' },
+                { type: 'image', src: '/projects/chartiste/accueil-fonctions.webp' },
+                { type: 'image', src: '/projects/chartiste/apercu.webp' },
+                { type: 'image', src: '/projects/chartiste/signaux.webp' },
+                { type: 'image', src: '/projects/chartiste/graphique.webp' },
+                { type: 'image', src: '/projects/chartiste/agents.webp' },
+                { type: 'image', src: '/projects/chartiste/backtest.webp' },
+                { type: 'image', src: '/projects/chartiste/positions.webp' },
+                { type: 'image', src: '/projects/chartiste/journal.webp' },
+                { type: 'image', src: '/projects/chartiste/parametres.webp' }
+            ],
+            galleryLayout: 'landscape',
+            demoUrl: 'https://ob.microminds.ink',
             isPrivate: true,
             features: [
-                "Boutique à l'adresse du vendeur, partagée par un lien ou un QR code",
-                "Produits numériques, formations vidéo en modules, services et articles physiques avec stock",
-                "Achat sans compte, payé en FCFA avec Notch Pay et vérifié avant la livraison",
-                "Téléchargement réservé à l'acheteur et suivi de chaque commande",
-                "Espace vendeur : ventes sur 7, 30 ou 90 jours, fichier clients et export CSV",
-                "Connexion par mot de passe ou code reçu par e-mail, et contrôle des appareils connectés",
-                "Application installable sur téléphone et ordinateur"
+                "Cinq agents IA spécialisés, suivis en direct étape par étape",
+                "Détection des figures chartistes sur 8 marchés, toutes les 5 minutes",
+                "Signaux complets avec entrée, stop, objectif et ratio",
+                "Backtest bougie par bougie, avec les écarts de prix de l'époque",
+                "Prise de position automatique optionnelle sur le compte Oanda de l'utilisateur",
+                "Journal automatique dont les leçons sont transmises aux agents",
+                "Alertes push et Telegram, connexion par passkey"
             ],
-            longDescription: "Linkyza donne à chaque vendeur une boutique en ligne qui tient dans un lien. Il y vend des produits numériques, des formations vidéo, des services et des articles physiques, sans abonnement : seule une commission est retenue sur les ventes payées. Ses clients ouvrent le lien, paient en FCFA avec Notch Pay sans créer de compte, puis retrouvent leur achat avec un code reçu par e-mail. Chaque paiement est vérifié avant la livraison, et le vendeur suit ses commandes, ses clients et ses revenus depuis son espace. L'application repose sur Next.js 16 et TypeScript, avec PostgreSQL et Prisma (plus de 40 modèles métier) pour les données, Better Auth pour les comptes et Inngest pour les tâches de fond. Le site est en ligne et le produit est toujours en développement.",
+            longDescription: "Chartiste repère les figures chartistes (doubles sommets, triangles, biseaux, canaux...) sur les prix Oanda, puis les fait relire par une équipe d'agents IA. L'agent technique juge la cassure, l'agent macroéconomique lit l'actualité, le chef décide de publier ou non, un agent de gestion suit les signaux ouverts et un agent journal tire les leçons de chaque trade. L'entrée, le stop et l'objectif de départ viennent toujours du calcul, jamais du modèle. La prise de position automatique est désactivée par défaut. L'application repose sur Next.js 16, TypeScript et PostgreSQL.",
             stackDetails: [
                 {
-                    category: "Frontend",
+                    category: "Agents IA",
                     items: [
-                        "Next.js 16 et React 19 : App Router et pages publiques rendues par le serveur pour le référencement",
-                        "TypeScript : typage strict sur l'ensemble du code",
-                        "Tailwind CSS 4 et TanStack Query : interface et accès aux données"
+                        "Orchestration : cinq agents aux rôles séparés, seul le chef peut publier un signal",
+                        "Fournisseurs au choix : Anthropic, OpenAI ou DeepSeek, avec la clé de l'utilisateur",
+                        "Garde-fous : niveaux de prix calculés par le code et quota d'appels quotidien"
                     ]
                 },
                 {
-                    category: "Données & Paiements",
+                    category: "Application & Données",
                     items: [
-                        "Supabase et Prisma 7 : PostgreSQL managé, plus de 40 modèles métier",
-                        "Better Auth : comptes, sessions et codes de connexion par e-mail",
-                        "Backblaze B2 : stockage privé des fichiers vendus, avec liens temporaires",
-                        "Notch Pay : paiements en FCFA, confirmés par webhook et relecture des transactions"
+                        "Next.js 16 & React 19 : interface et API dans une seule application TypeScript",
+                        "PostgreSQL : signaux, journal, leçons et réglages",
+                        "Server-Sent Events : activité des agents diffusée en direct",
+                        "Lightweight Charts : bougies, tracés des agents et niveaux des signaux"
                     ]
                 },
                 {
-                    category: "Automatisation & Qualité",
+                    category: "Sécurité & Déploiement",
                     items: [
-                        "Inngest : synchronisation des transactions, emails et reprises sur échec",
-                        "GitHub Actions : code, types, tests et build vérifiés à chaque pull request"
+                        "Passkeys WebAuthn : connexion sans mot de passe",
+                        "AES-256-GCM : chiffrement des clés Oanda et IA",
+                        "Docker Compose : application et base sur un réseau privé"
                     ]
                 }
             ]

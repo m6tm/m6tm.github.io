@@ -150,6 +150,47 @@
     "rights": "Tous droits réservés."
   },
   "projectData": {
+    "chartiste": {
+      "title": "Chartiste - Signaux de trading par agents IA",
+      "description": "Application de trading où cinq agents IA lisent les graphiques et l'actualité économique, puis publient des signaux d'achat et de vente sur le Forex et l'or, avec entrée, stop et objectif.",
+      "longDescription": "Chartiste repère les figures chartistes (doubles sommets, triangles, biseaux, canaux...) sur les prix Oanda, puis les fait relire par une équipe d'agents IA. L'agent technique juge la cassure, l'agent macroéconomique lit l'actualité, le chef décide de publier ou non, un agent de gestion suit les signaux ouverts et un agent journal tire les leçons de chaque trade. L'entrée, le stop et l'objectif de départ viennent toujours du calcul, jamais du modèle. La prise de position automatique est désactivée par défaut. L'application repose sur Next.js 16, TypeScript et PostgreSQL.",
+      "features": [
+        "Cinq agents IA spécialisés, suivis en direct étape par étape",
+        "Détection des figures chartistes sur 8 marchés, toutes les 5 minutes",
+        "Signaux complets avec entrée, stop, objectif et ratio",
+        "Backtest bougie par bougie, avec les écarts de prix de l'époque",
+        "Prise de position automatique optionnelle sur le compte Oanda de l'utilisateur",
+        "Journal automatique dont les leçons sont transmises aux agents",
+        "Alertes push et Telegram, connexion par passkey"
+      ],
+      "stackDetails": [
+        {
+          "category": "Agents IA",
+          "items": [
+            "Orchestration : cinq agents aux rôles séparés, seul le chef peut publier un signal",
+            "Fournisseurs au choix : Anthropic, OpenAI ou DeepSeek, avec la clé de l'utilisateur",
+            "Garde-fous : niveaux de prix calculés par le code et quota d'appels quotidien"
+          ]
+        },
+        {
+          "category": "Application & Données",
+          "items": [
+            "Next.js 16 & React 19 : interface et API dans une seule application TypeScript",
+            "PostgreSQL : signaux, journal, leçons et réglages",
+            "Server-Sent Events : activité des agents diffusée en direct",
+            "Lightweight Charts : bougies, tracés des agents et niveaux des signaux"
+          ]
+        },
+        {
+          "category": "Sécurité & Déploiement",
+          "items": [
+            "Passkeys WebAuthn : connexion sans mot de passe",
+            "AES-256-GCM : chiffrement des clés Oanda et IA",
+            "Docker Compose : application et base sur un réseau privé"
+          ]
+        }
+      ]
+    },
     "facturello": {
       "title": "Facturello - Facturation simplifiée pour freelances",
       "description": "Micro-SaaS de facturation pour freelances et solopreneurs : factures élégantes, paiements en ligne multi-providers (NotchPay, KPay, PayPal), relances automatiques et assistant IA intégré pour gérer toute son activité en un seul endroit.",
@@ -418,6 +459,14 @@
       ]
     },
     "tagJustifications": {
+      "chartiste": {
+        "Next.js 16": "J'ai réuni l'interface, l'API et les agents dans une seule application : un seul déploiement à surveiller.",
+        "TypeScript": "Quand un calcul fixe un stop, je ne veux pas d'approximation : le typage strict sécurise les règles de trading.",
+        "LLM": "Je préfère plusieurs agents qui se relisent à un seul modèle : chacun a un rôle précis et le chef peut refuser un signal.",
+        "PostgreSQL": "Signaux, positions et leçons sont liés entre eux : j'ai besoin de ses garanties d'intégrité.",
+        "Oanda API": "Elle me donne de vrais prix et l'exécution au même endroit, sur compte démo ou réel.",
+        "Docker": "Les agents tournent jour et nuit : le conteneur redémarre seul et ils reprennent leur travail."
+      },
       "facturello": {
         "Astro": "Je l'ai choisi pour son hydratation partielle : les pages se chargent quasi instantanément, car le JavaScript n'est embarqué que là où j'ai besoin d'interactivité.",
         "Svelte": "J'aime sa compacité : des composants compilés sans virtual DOM, ça me donne une interface réactive et très légère.",

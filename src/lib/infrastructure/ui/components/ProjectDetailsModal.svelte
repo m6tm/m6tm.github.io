@@ -149,7 +149,11 @@
         {#if project.gallery && project.gallery.length > 0}
           <div class="gallery-section-full">
             <h3 class="modal-section-title">{$_("projects.modal.gallery")}</h3>
-            <MediaCarousel items={project.gallery} title={project.title} />
+            <MediaCarousel
+              items={project.gallery}
+              title={project.title}
+              landscape={project.galleryLayout === "landscape"}
+            />
           </div>
         {/if}
 

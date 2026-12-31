@@ -13,9 +13,10 @@
     poster?: string;
   }
 
-  let { items, title = "" } = $props<{
+  let { items, title = "", landscape = false } = $props<{
     items: MediaItem[];
     title?: string;
+    landscape?: boolean;
   }>();
 
   let swiperContainer = $state<HTMLElement>();
@@ -64,7 +65,7 @@
             spaceBetween: 16,
           },
           1024: {
-            slidesPerView: 4,
+            slidesPerView: landscape ? 2 : 4,
             spaceBetween: 16,
           },
         },
@@ -78,7 +79,7 @@
   });
 </script>
 
-<div class="media-carousel-wrapper">
+<div class="media-carousel-wrapper" class:landscape>
   <div class="swiper" bind:this={swiperContainer}>
     <div class="swiper-wrapper">
       {#each items as item, index}
@@ -353,6 +354,10 @@
     .media-item-container {
       aspect-ratio: 4/5;
     }
+  }
+
+  .landscape .media-item-container {
+    aspect-ratio: 16/10;
   }
 
   /* Lightbox Styles */
