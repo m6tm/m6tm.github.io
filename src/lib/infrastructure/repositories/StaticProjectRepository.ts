@@ -11,14 +11,18 @@ export class StaticProjectRepository implements ProjectRepository {
             title: 'Linkyza - Boutique en ligne en un seul lien',
             description: "Plateforme de vente en ligne pensée pour l'Afrique : chaque vendeur partage sa boutique par un lien ou un QR code, y vend e-books, formations et services, et ses clients paient en FCFA avec Notch Pay, sans créer de compte.",
             image: '/projects/linkyza.png',
-            tags: ['Next.js 16', 'TypeScript', 'Supabase', 'Prisma', 'Better Auth', 'Inngest', 'NotchPay'],
+            tags: ['LangGraph', 'Langfuse', 'MCP', 'Docker', 'TypeScript', 'Next.js 16', 'Inngest', 'Prisma', 'Supabase', 'Better Auth', 'NotchPay'],
             tagJustifications: {
-                'Next.js 16': "Je l'ai pris pour l'App Router et le rendu serveur : les boutiques restent bien référencées tout en offrant des interactions riches.",
+                'LangGraph': "Il pilote l'agent de surveillance : les limites d'appels et de tokens sont dans le graphe, hors de portée du modèle.",
+                'Langfuse': "Chaque appel aux modèles y est tracé, une fois les textes privés retirés.",
+                'MCP': "Les agents reçoivent leurs outils par ce protocole : je contrôle au même endroit ce qu'ils ont le droit de faire.",
+                'Docker': "Image en plusieurs étapes, sans droits root, avec une image à part pour les migrations.",
                 'TypeScript': "Avec ~40 modèles métier, je ne prends pas de risque : le typage strict me permet de refactoriser l'esprit tranquille.",
-                'Supabase': "J'y garde la base PostgreSQL managée ; les comptes et les fichiers vendus ont maintenant leurs propres services.",
-                'Prisma': "Le schéma dépasse 40 modèles, et Prisma me garde type-safe de bout en bout avec des migrations maîtrisées.",
-                'Better Auth': "J'y ai déplacé les comptes et les sessions : tout vit dans ma propre base, avec la connexion par code reçu par e-mail.",
+                'Next.js 16': "Je l'ai pris pour l'App Router et le rendu serveur : les boutiques restent bien référencées tout en offrant des interactions riches.",
                 'Inngest': "Je m'en sers pour fiabiliser les paiements : synchronisation des transactions et emails, avec retries automatiques.",
+                'Prisma': "Le schéma dépasse 40 modèles, et Prisma me garde type-safe de bout en bout avec des migrations maîtrisées.",
+                'Supabase': "J'y garde la base PostgreSQL managée ; les comptes et les fichiers vendus ont maintenant leurs propres services.",
+                'Better Auth': "J'y ai déplacé les comptes et les sessions : tout vit dans ma propre base, avec la connexion par code reçu par e-mail.",
                 'NotchPay': "C'est la passerelle pensée pour l'Afrique : paiements Mobile Money en FCFA, je n'ai rien trouvé d'aussi adapté."
             },
             demoUrl: 'https://linkyza.store',
@@ -66,14 +70,18 @@ export class StaticProjectRepository implements ProjectRepository {
             title: 'Facturello - Facturation simplifiée pour freelances',
             description: "Micro-SaaS de facturation pour freelances et solopreneurs : factures élégantes, paiements en ligne multi-providers (NotchPay, KPay, PayPal), relances automatiques et assistant IA intégré pour gérer toute son activité en un seul endroit.",
             image: '/projects/facturello.png',
-            tags: ['Astro', 'Svelte', 'Tailwind CSS', 'Supabase', 'Prisma', 'Inngest', 'Vercel'],
+            tags: ['LangGraph', 'MCP', 'RAG pgvector', 'Inngest', 'TypeScript', 'Astro', 'Svelte', 'Prisma', 'Supabase', 'Tailwind CSS', 'Vercel'],
             tagJustifications: {
+                'LangGraph': "L'assistant est un graphe : il cherche le contexte, réfléchit, appelle ses outils et recommence si besoin.",
+                'MCP': "L'agent découvre ses outils par ce protocole. J'en ajoute un sans toucher au graphe.",
+                'RAG pgvector': "Factures et clients sont cherchés par le sens dans PostgreSQL, sans base vectorielle à part.",
+                'Inngest': "Je l'intègre pour tout ce qui doit tourner en tâche de fond : relances et expirations se déclenchent seules, avec reprise sur échec.",
+                'TypeScript': "Un seul langage pour l'interface, l'API et l'agent.",
                 'Astro': "Je l'ai choisi pour son hydratation partielle : les pages se chargent quasi instantanément, car le JavaScript n'est embarqué que là où j'ai besoin d'interactivité.",
                 'Svelte': "J'aime sa compacité : des composants compilés sans virtual DOM, ça me donne une interface réactive et très légère.",
-                'Tailwind CSS': "Je l'utilise pour itérer vite : tout le design system tient dans le markup, responsive inclus, sans feuilles de style à maintenir.",
-                'Supabase': "Ça m'a évité de monter un backend : auth, PostgreSQL et stockage sont gérés, je me concentre sur le produit.",
                 'Prisma': "Je ne me passe plus de son typage : le schéma me sert de contrat et mes évolutions restent sûres.",
-                'Inngest': "Je l'intègre pour tout ce qui doit tourner en tâche de fond : relances et expirations se déclenchent seules, avec reprise sur échec.",
+                'Supabase': "Ça m'a évité de monter un backend : auth, PostgreSQL et stockage sont gérés, je me concentre sur le produit.",
+                'Tailwind CSS': "Je l'utilise pour itérer vite : tout le design system tient dans le markup, responsive inclus, sans feuilles de style à maintenir.",
                 'Vercel': "Je déploie sans y penser : chaque push est en production en quelques minutes, zéro configuration."
             },
             demoUrl: 'https://facturello.work',
@@ -111,7 +119,7 @@ export class StaticProjectRepository implements ProjectRepository {
                         "LangChain & LangGraph : Assistant IA conversationnel avec RAG documentaire",
                         "Emails transactionnels avec Resend",
                         "Génération de PDF professionnels",
-                        "Déploiement Vercel, image Docker disponible"
+                        "Déploiement Vercel"
                     ]
                 }
             ]
@@ -121,14 +129,15 @@ export class StaticProjectRepository implements ProjectRepository {
             title: 'Chartiste - Signaux de trading par agents IA',
             description: "Application de trading où cinq agents IA lisent les graphiques et l'actualité économique, puis publient des signaux d'achat et de vente sur le Forex et l'or, avec entrée, stop et objectif.",
             image: '/projects/chartiste/miniature.webp',
-            tags: ['Next.js 16', 'TypeScript', 'LLM', 'PostgreSQL', 'Oanda API', 'Docker'],
+            tags: ['Multi-agent LLM', 'Docker', 'TypeScript', 'Next.js 16', 'PostgreSQL', 'SSE', 'Oanda API'],
             tagJustifications: {
-                'Next.js 16': "J'ai réuni l'interface, l'API et les agents dans une seule application : un seul déploiement à surveiller.",
+                'Multi-agent LLM': "Je préfère plusieurs agents qui se relisent à un seul modèle : chacun a un rôle précis et le chef peut refuser un signal.",
+                'Docker': "Les agents tournent jour et nuit : le conteneur redémarre seul et ils reprennent leur travail.",
                 'TypeScript': "Quand un calcul fixe un stop, je ne veux pas d'approximation : le typage strict sécurise les règles de trading.",
-                'LLM': "Je préfère plusieurs agents qui se relisent à un seul modèle : chacun a un rôle précis et le chef peut refuser un signal.",
+                'Next.js 16': "J'ai réuni l'interface, l'API et les agents dans une seule application : un seul déploiement à surveiller.",
                 'PostgreSQL': "Signaux, positions et leçons sont liés entre eux : j'ai besoin de ses garanties d'intégrité.",
-                'Oanda API': "Elle me donne de vrais prix et l'exécution au même endroit, sur compte démo ou réel.",
-                'Docker': "Les agents tournent jour et nuit : le conteneur redémarre seul et ils reprennent leur travail."
+                'SSE': "L'activité des agents arrive en direct à l'écran, avec une simple connexion HTTP.",
+                'Oanda API': "Elle me donne de vrais prix et l'exécution au même endroit, sur compte démo ou réel."
             },
             gallery: [
                 { type: 'image', src: '/projects/chartiste/accueil.webp' },
@@ -188,13 +197,15 @@ export class StaticProjectRepository implements ProjectRepository {
             title: 'Hubwren - Vos outils MCP dans votre poche',
             description: "Application Android qui relie Claude, OpenAI ou Gemini à vos serveurs MCP. L'IA propose d'utiliser un outil, l'app montre exactement ce qui sera envoyé, et rien ne part sans votre accord.",
             image: '/projects/hubwren/banniere.jpg',
-            tags: ['Flutter', 'MCP', 'Riverpod', 'Drift', 'OAuth'],
+            tags: ['MCP', 'Human-in-the-loop', 'Dart', 'Flutter', 'OAuth', 'Riverpod', 'Drift'],
             tagJustifications: {
-                'Flutter': "Une seule base Dart pour toute l'app, avec la maîtrise du rendu qu'il me fallait pour les effets de verre et les animations.",
                 'MCP': "C'est le standard ouvert pour donner des outils à une IA : un serveur ajouté, et ses outils sont utilisables sans code spécifique.",
+                'Human-in-the-loop': "L'IA propose, l'utilisateur lit les paramètres exacts et décide.",
+                'Dart': "La boucle d'agent et le streaming des trois fournisseurs sont écrits directement en Dart.",
+                'Flutter': "Une seule base Dart pour toute l'app, avec la maîtrise du rendu qu'il me fallait pour les effets de verre et les animations.",
+                'OAuth': "Pour les serveurs protégés, l'utilisateur se connecte dans son navigateur : l'app ne voit jamais son mot de passe.",
                 'Riverpod': "Il me sert d'état et d'injection de dépendances : je remplace un service par un faux dans les tests sans toucher aux écrans.",
-                'Drift': "Du SQLite typé avec des migrations contrôlées : les conversations restent sur le téléphone.",
-                'OAuth': "Pour les serveurs protégés, l'utilisateur se connecte dans son navigateur : l'app ne voit jamais son mot de passe."
+                'Drift': "Du SQLite typé avec des migrations contrôlées : les conversations restent sur le téléphone."
             },
             githubUrl: 'https://github.com/m6tm/hubwren',
             gallery: [
@@ -249,12 +260,13 @@ export class StaticProjectRepository implements ProjectRepository {
             title: 'K-Sport Agency',
             description: "Agence de management sportif spécialisée dans l'accompagnement d'athlètes de haut niveau (football, basketball et plus). Gestion de carrière, négociation et développement d'image.",
             image: '/projects/k-sportagency.png',
-            tags: ['SvelteKit', 'Tailwind CSS', 'Supabase', 'SEO'],
+            tags: ['TypeScript', 'SvelteKit', 'Prisma', 'PostgreSQL', 'Supabase'],
             tagJustifications: {
+                'TypeScript': "Le même langage du formulaire public jusqu'à la base de données.",
                 'SvelteKit': "Je voulais un site premium et très rapide : le rendu serveur et les transitions fluides font le job.",
-                'Tailwind CSS': "J'ai construit l'identité visuelle avec : un design system utilitaire, cohérent du premier au dernier écran.",
-                'Supabase': "Pour un site vitrine, pas besoin de backend dédié : je gère contenus et formulaires directement avec.",
-                'SEO': "J'y ai passé du temps exprès : balises, sitemap et performances soignés pour que clubs et athlètes nous trouvent."
+                'Prisma': "Il lit et écrit les données du tableau de bord, derrière des interfaces que je peux remplacer.",
+                'PostgreSQL': "Candidatures, contacts, actualités et galeries y sont rangés.",
+                'Supabase': "Je lui confie la connexion à l'espace d'administration et le stockage des fichiers."
             },
             features: [
                 "Management de carrière global et stratégique",
@@ -307,7 +319,7 @@ export class StaticProjectRepository implements ProjectRepository {
             title: 'Medin Plus - Reseau Medical',
             description: 'Application web de reseau social pour medecins avec partage de cas cliniques et collaboration professionnelle. Accès fermé et sécurisé disponible uniquement pour les medecins inscrits.',
             image: '/projects/medin-plus.png',
-            tags: ['Angular', 'Laravel', 'Supabase'],
+            tags: ['TypeScript', 'Angular', 'PHP', 'Laravel', 'Supabase'],
             tagJustifications: {
                 'Angular': "Pour une application métier complexe, je préfère sa structure typée : ça reste maintenable sur la durée.",
                 'Laravel': "Je connais bien son écosystème PHP : mature, avec un ORM expressif, parfait pour l'API.",
@@ -321,14 +333,17 @@ export class StaticProjectRepository implements ProjectRepository {
             title: 'Fluidio Shop',
             description: "Marketplace e-commerce full-stack connectant vendeurs, acheteurs et affiliés : app mobile Flutter, API Flask, temps réel WebSocket, paiements mobile money (Orange Money, MTN MoMo) et géolocalisation des boutiques.",
             image: '/projects/fluidio/bannier.png',
-            tags: ['Flutter', 'Flask', 'PostgreSQL', 'Soketi', 'Redis', 'Docker'],
+            tags: ['Docker', 'Inngest', 'Offline-first', 'Python', 'Flutter', 'Flask', 'Redis', 'Soketi', 'PostgreSQL'],
             tagJustifications: {
+                'Docker': "Ça me garantit que dev, staging et prod sont identiques, et je déploie en une commande.",
+                'Inngest': "Il porte les tâches de fond, comme la création d'une boutique, et relance celles qui échouent.",
+                'Offline-first': "Le réseau coupe souvent : les modifications attendent sur le téléphone et repartent toutes seules.",
+                'Python': "Tout le backend est en Python, avec SQLAlchemy et 42 migrations de base.",
                 'Flutter': "Je ne voulais pas écrire deux apps : une seule base Dart me donne Android et iOS avec des performances natives.",
                 'Flask': "Je l'ai choisi léger et modulaire : l'architecture hexagonale me permet de faire grandir l'API proprement.",
-                'PostgreSQL': "Pour des commandes, commissions et stocks, je veux de l'intégrité : ses contraintes relationnelles me la garantissent.",
+                'Redis': "Il garde les derniers événements pour rattraper une déconnexion, et compte les requêtes pour les limiter.",
                 'Soketi': "Je l'héberge moi-même : du temps réel compatible Pusher sans payer chaque connexion.",
-                'Redis': "Je le mets entre les instances : cache et messagerie partagés pour le service temps réel.",
-                'Docker': "Ça me garantit que dev, staging et prod sont identiques, et je déploie en une commande."
+                'PostgreSQL': "Pour des commandes, commissions et stocks, je veux de l'intégrité : ses contraintes relationnelles me la garantissent."
             },
             gallery: [
                 { type: 'video', src: '/projects/fluidio/acheteur.mp4' },
@@ -361,7 +376,7 @@ export class StaticProjectRepository implements ProjectRepository {
                 {
                     category: "Temps réel",
                     items: [
-                        "Soketi (serveur WebSocket compatible protocole Pusher) avec adaptateur Redis pour le scaling horizontal",
+                        "Soketi (serveur WebSocket compatible protocole Pusher), avec Redis pour rejouer les événements manqués",
                         "Firebase Cloud Messaging pour les notifications push",
                         "Messagerie, présence et notifications multi-canal"
                     ]
@@ -397,14 +412,17 @@ export class StaticProjectRepository implements ProjectRepository {
             title: 'Pépites Academy',
             description: "Plateforme complète de gestion d'académie de football : site web et back-office (SvelteKit), API REST (Flask), app mobile de terrain (Flutter) avec scan QR des présences, bulletins et SMS — le pôle formation de K-Sport Agency.",
             image: '/projects/pepites-acedemy.png',
-            tags: ['SvelteKit', 'Flask', 'Flutter', 'NestJS', 'PostgreSQL', 'Docker'],
+            tags: ['Docker', 'Traefik', 'Python', 'Flask', 'SvelteKit', 'TypeScript', 'Flutter', 'PostgreSQL', 'Inngest'],
             tagJustifications: {
-                'SvelteKit': "J'ai réuni le site public et le back-office dans une seule app : rapide, et bien référencée.",
+                'Docker': "Je reproduis le même backend du dev à la prod : fini les « ça marchait sur ma machine ».",
+                'Traefik': "Il reçoit le trafic devant les deux instances de l'API.",
+                'Python': "L'API est en Python 3.12, avec plus de 200 fonctions de test.",
                 'Flask': "J'ai exposé tous les modules métier en REST, avec Swagger : les autres composants s'y branchent facilement.",
+                'SvelteKit': "J'ai réuni le site public et le back-office dans une seule app : rapide, et bien référencée.",
+                'TypeScript': "Le site et le back-office sont typés de bout en bout.",
                 'Flutter': "Sur le terrain, le réseau n'est pas garanti : j'ai conçu l'app hors-ligne d'abord, les présences se scannent même sans réseau.",
-                'NestJS': "Je l'ai ajouté pour le temps réel : un microservice modulaire, prêt à se brancher sur un bus d'événements.",
                 'PostgreSQL': "Présences et bulletins ne souffrent aucune erreur : j'ai besoin de ses garanties d'intégrité.",
-                'Docker': "Je reproduis le même backend du dev à la prod : fini les « ça marchait sur ma machine »."
+                'Inngest': "Il lance les sauvegardes planifiées, étape par étape, avec reprise en cas d'échec."
             },
             gallery: [
                 { type: 'image', src: '/projects/pepites-academy/onboarding-1.png' },
@@ -458,7 +476,7 @@ export class StaticProjectRepository implements ProjectRepository {
                     category: "Site Web & Back-office",
                     items: [
                         "SvelteKit 2 / Svelte 5, Tailwind CSS 4, éditeur riche TipTap",
-                        "Dexie (IndexedDB) : données de secours et mode hors-ligne",
+                        "Dexie (IndexedDB) : garde la clé qui chiffre les jetons de session",
                         "Scan QR web (html5-qrcode), imports/exports Excel (xlsx)",
                         "Déploiement Vercel"
                     ]
@@ -499,12 +517,13 @@ export class StaticProjectRepository implements ProjectRepository {
                 { type: 'image', src: '/projects/poweralert/notification.png' },
                 { type: 'image', src: '/projects/poweralert/tray.png' }
             ],
-            tags: ['Tauri', 'Rust', 'Astro', 'TypeScript'],
+            tags: ['Rust', 'Tauri', 'Tokio', 'TypeScript', 'Astro'],
             tagJustifications: {
-                'Tauri': "Je voulais une app de 2 Mo, pas un Chromium embarqué : le webview du système suffisait largement.",
                 'Rust': "Pour accéder à la batterie en bas niveau, je voulais de la fiabilité : pas de fuite mémoire, pas de crash.",
-                'Astro': "C'est une app qui vit en tâche de fond : je lui ai fait une interface quasi sans JavaScript, discrète et rapide.",
-                'TypeScript': "Ça me sécurise les échanges entre l'interface et les commandes Rust via les IPC de Tauri."
+                'Tauri': "Je voulais une app de 2 Mo, pas un Chromium embarqué : le webview du système suffisait largement.",
+                'Tokio': "La surveillance tourne en asynchrone, sans bloquer l'interface.",
+                'TypeScript': "Ça me sécurise les échanges entre l'interface et les commandes Rust via les IPC de Tauri.",
+                'Astro': "C'est une app qui vit en tâche de fond : je lui ai fait une interface quasi sans JavaScript, discrète et rapide."
             },
             isPrivate: true,
             featured: false,

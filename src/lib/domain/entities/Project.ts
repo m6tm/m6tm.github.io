@@ -17,6 +17,8 @@ export interface Project {
     features?: string[];
     longDescription?: string;
     stackDetails?: { category: string, items: string[] }[];
+    /** Choix techniques marquants, invisibles à l'usage. Textes dans les fichiers de langue. */
+    engineering?: { title: string, detail: string }[];
     /** Justification de l'usage de chaque technologie (clé = tag). */
     tagJustifications?: Record<string, string>;
     credentials?: { role: string, email: string }[];
