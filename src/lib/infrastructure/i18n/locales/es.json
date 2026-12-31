@@ -462,22 +462,22 @@
     },
     "fluidio": {
       "title": "Fluidio Shop",
-      "description": "Marketplace e-commerce full-stack que conecta vendedores, compradores y afiliados: app móvil Flutter, API Flask, tiempo real WebSocket, pagos mobile money (Orange Money, MTN MoMo) y geolocalización de tiendas.",
-      "longDescription": "Fluidio Shop es un marketplace multi-actores diseñado para el mercado camerunés, y más ampliamente África central. El ecosistema incluye una app móvil Flutter (espacios comprador, vendedor y afiliado con temas dedicados), una API Flask en arquitectura hexagonal (~25 módulos de negocio), un servicio de tiempo real (mensajería, presencia, notificaciones) y una orquestación Docker multi-entorno. Los pagos se apoyan en Orange Money y MTN MoMo con confirmación por webhook y notificación push.",
+      "description": "Marketplace e-commerce full-stack que conecta vendedores, compradores y afiliados: app móvil Flutter, API Flask y tiendas localizables en un mapa. El pago mobile money (Orange Money, MTN MoMo) está en proceso de integración.",
+      "longDescription": "Fluidio Shop es un marketplace multi-actores diseñado para el mercado camerunés, y más ampliamente África central. El ecosistema incluye una app móvil Flutter (espacios comprador, vendedor y afiliado con temas dedicados), una API Flask en arquitectura hexagonal, un servicio de tiempo real y una orquestación Docker multi-entorno. El producto está en desarrollo: el proceso de pago con Orange Money y MTN MoMo y las pantallas de mensajería están diseñados en la app, y su conexión con el backend está en curso.",
       "features": [
         "Tres espacios de usuario (comprador, vendedor, afiliado) con conversión de perfil",
         "Tiendas privadas: código de tienda, QR code, deep links y tema personalizable",
-        "Pagos Orange Money y MTN MoMo con webhooks y notificaciones push",
-        "Mensajería en tiempo real: conversaciones, indicador de escritura, acuses de lectura",
-        "Programa de afiliación: patrocinio, comisiones y retiros",
-        "Geolocalización de tiendas y productos en tiempo real"
+        "Proceso de pago con Orange Money y MTN MoMo, en integración",
+        "Mensajería entre compradores y vendedores, en proceso de conexión al tiempo real",
+        "Espacio de afiliado con referidos y solicitudes de retiro",
+        "Tiendas localizadas en un mapa de OpenStreetMap"
       ],
       "stackDetails": [
         {
           "category": "Backend e Infraestructura",
           "items": [
             "API hexagonal Flask 3: JWT, rate limiting, documentación Swagger",
-            "PostgreSQL alojado en Supabase con migraciones Alembic/SQLAlchemy",
+            "PostgreSQL con migraciones Alembic/SQLAlchemy",
             "Orquestación Docker multi-entorno (dev, staging, prod)",
             "Emails transaccionales Resend y trabajos en segundo plano Inngest"
           ]
@@ -487,15 +487,15 @@
           "items": [
             "Soketi (servidor WebSocket compatible con protocolo Pusher), con Redis para reproducir los eventos perdidos",
             "Firebase Cloud Messaging para las notificaciones push",
-            "Mensajería, presencia y notificaciones multi-canal"
+            "Acceso controlado canal por canal, denegado por defecto"
           ]
         },
         {
           "category": "Aplicación Móvil",
           "items": [
             "Flutter: gestión de estado BLoC, GoRouter, inyección de dependencias GetIt",
-            "Isar: base de datos local para el modo sin conexión",
-            "Cliente Pusher para eventos en tiempo real, biometría (Face ID / huella)"
+            "Isar: cola local de los cambios hechos sin conexión",
+            "Una sola renovación de sesión para todas las peticiones en espera cuando caduca el token"
           ]
         },
         {
@@ -504,7 +504,7 @@
             "Mapas OpenStreetMap (flutter_map, geolocator, geocoding): mapas interactivos sin dependencia propietaria",
             "FL Chart: paneles de vendedores y afiliados",
             "Códigos QR (qr_flutter, mobile_scanner): tiendas y validación rápida",
-            "Multimedia: selector de imágenes, mensajes de voz (record/just_audio), reproductor de vídeo"
+            "Multimedia: selector de imágenes, grabación de voz, reproductor de vídeo"
           ]
         }
       ],
@@ -545,14 +545,14 @@
     "pepites-academy": {
       "title": "Pépites Academy",
       "description": "Plataforma completa de gestión de academia de fútbol: sitio web y back-office (SvelteKit), API REST (Flask), app móvil de campo (Flutter) con escaneo QR de asistencias, boletas y SMS — el polo formación de K-Sport Agency.",
-      "longDescription": "Pépites Academy pasó de un sitio vitrina a una plataforma completa de gestión de academia con cuatro componentes: un sitio web SvelteKit con back-office (académicos, sesiones, asistencias, boletas, candidaturas, SMS), una API REST Flask documentada con Swagger, una app móvil Flutter de campo (escaneo QR de asistencias, anotaciones, boletas PDF) y un microservicio de tiempo real NestJS/Socket.io. Todos los componentes siguen una arquitectura hexagonal.",
+      "longDescription": "Pépites Academy pasó de un sitio vitrina a una plataforma completa de gestión de academia con tres componentes: un sitio web SvelteKit con back-office (académicos, sesiones, asistencias, boletas, candidaturas, SMS), una API REST Flask documentada con Swagger y una app móvil Flutter de campo (escaneo QR de asistencias, anotaciones, boletas PDF). Un microservicio de tiempo real NestJS/Socket.io está escrito y falta conectarlo a los demás componentes.",
       "features": [
         "Back-office completo: académicos, entrenadores, sesiones, asistencias, boletas",
         "Escaneo QR de entradas y salidas en el estadio",
         "App móvil de campo: anotaciones, talleres, boletas PDF con gráficos radar",
         "Módulo SMS (pasarela NEXAH) con importación CSV/Excel y envíos masivos",
         "Notificaciones push Firebase y emails transaccionales (Resend)",
-        "Modo sin conexión con sincronización resiliente (web y móvil)"
+        "Modo sin conexión con sincronización en la app móvil"
       ],
       "stackDetails": [
         {
@@ -584,8 +584,8 @@
         {
           "category": "Tiempo Real",
           "items": [
-            "Microservicio NestJS 11 con gateways Socket.io",
-            "Redis previsto para el escalado horizontal"
+            "Microservicio NestJS 11 con gateways Socket.io, aún sin conectar a los demás componentes",
+            "Redis Streams para reproducir los eventos perdidos"
           ]
         }
       ],

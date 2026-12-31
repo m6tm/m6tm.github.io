@@ -462,22 +462,22 @@
     },
     "fluidio": {
       "title": "Fluidio Shop",
-      "description": "Full-stack e-commerce marketplace connecting sellers, buyers and affiliates: Flutter mobile app, Flask API, real-time WebSocket, mobile money payments (Orange Money, MTN MoMo) and shop geolocation.",
-      "longDescription": "Fluidio Shop is a multi-actor marketplace designed for the Cameroonian market, and Central Africa more broadly. The ecosystem includes a Flutter mobile app (buyer, seller and affiliate spaces with dedicated themes), a hexagonal Flask API (~25 business modules), a real-time service (messaging, presence, notifications) and multi-environment Docker orchestration. Payments rely on Orange Money and MTN MoMo with webhook confirmation and push notifications.",
+      "description": "Full-stack e-commerce marketplace connecting sellers, buyers and affiliates: Flutter mobile app, Flask API and shops you can find on a map. Mobile money payment (Orange Money, MTN MoMo) is being integrated.",
+      "longDescription": "Fluidio Shop is a multi-actor marketplace designed for the Cameroonian market, and Central Africa more broadly. The ecosystem includes a Flutter mobile app (buyer, seller and affiliate spaces with dedicated themes), a hexagonal Flask API, a real-time service and multi-environment Docker orchestration. The product is in development: the Orange Money and MTN MoMo payment flow and the messaging screens are designed in the app, and connecting them to the backend is in progress.",
       "features": [
         "Three user spaces (buyer, seller, affiliate) with profile conversion",
         "Private shops: shop code, QR code, deep links and customizable theme",
-        "Orange Money and MTN MoMo payments with webhooks and push notifications",
-        "Real-time messaging: conversations, typing indicator, read receipts",
-        "Affiliate program: referral, commissions and withdrawals",
-        "Real-time geolocation of shops and products"
+        "Orange Money and MTN MoMo payment flow, integration in progress",
+        "Messaging between buyers and sellers, being connected to the real-time service",
+        "Affiliate space with referrals and withdrawal requests",
+        "Shops located on an OpenStreetMap map"
       ],
       "stackDetails": [
         {
           "category": "Backend & Infrastructure",
           "items": [
             "Flask 3 hexagonal API: JWT, rate limiting, Swagger documentation",
-            "PostgreSQL hosted on Supabase with Alembic/SQLAlchemy migrations",
+            "PostgreSQL with Alembic/SQLAlchemy migrations",
             "Multi-environment Docker orchestration (dev, staging, prod)",
             "Resend transactional emails and Inngest background jobs"
           ]
@@ -487,15 +487,15 @@
           "items": [
             "Soketi (WebSocket server with Pusher-compatible protocol), with Redis to replay missed events",
             "Firebase Cloud Messaging for push notifications",
-            "Multi-channel messaging, presence and notifications"
+            "Access checked channel by channel, denied by default"
           ]
         },
         {
           "category": "Mobile Application",
           "items": [
             "Flutter: BLoC state management, GoRouter, GetIt dependency injection",
-            "Isar: local database for offline mode",
-            "Pusher client for real-time events, biometrics (Face ID / fingerprint)"
+            "Isar: local queue of changes made offline",
+            "A single sign-in refresh for all waiting requests when the token expires"
           ]
         },
         {
@@ -504,7 +504,7 @@
             "OpenStreetMap maps (flutter_map, geolocator, geocoding): interactive maps without proprietary dependency",
             "FL Chart: seller and affiliate dashboards",
             "QR codes (qr_flutter, mobile_scanner): shops and quick validation",
-            "Rich media: image picker, voice messages (record/just_audio), video player"
+            "Rich media: image picker, voice recording, video player"
           ]
         }
       ],
@@ -545,14 +545,14 @@
     "pepites-academy": {
       "title": "Pépites Academy",
       "description": "Complete football academy management platform: website and back-office (SvelteKit), REST API (Flask), field mobile app (Flutter) with QR attendance scanning, report cards and SMS — the training division of K-Sport Agency.",
-      "longDescription": "Pépites Academy grew from a showcase website into a complete academy management platform with four components: a SvelteKit website with a back-office (academics, sessions, attendance, report cards, applications, SMS), a Swagger-documented Flask REST API, a Flutter field mobile app (QR attendance scanning, annotations, PDF report cards) and a NestJS/Socket.io real-time microservice. All components follow a hexagonal architecture.",
+      "longDescription": "Pépites Academy grew from a showcase website into a complete academy management platform with three components: a SvelteKit website with a back-office (academics, sessions, attendance, report cards, applications, SMS), a Swagger-documented Flask REST API and a Flutter field mobile app (QR attendance scanning, annotations, PDF report cards). A NestJS/Socket.io real-time microservice is written and still has to be connected to the other components.",
       "features": [
         "Complete back-office: academics, coaches, sessions, attendance, report cards",
         "QR scanning of stadium entries and exits",
         "Field mobile app: annotations, workshops, PDF report cards with radar charts",
         "SMS module (NEXAH gateway) with CSV/Excel import and bulk sending",
         "Firebase push notifications and transactional emails (Resend)",
-        "Offline mode with resilient synchronization (web and mobile)"
+        "Offline mode with synchronization in the mobile app"
       ],
       "stackDetails": [
         {
@@ -584,8 +584,8 @@
         {
           "category": "Real-time",
           "items": [
-            "NestJS 11 microservice with Socket.io gateways",
-            "Redis planned for horizontal scaling"
+            "NestJS 11 microservice with Socket.io gateways, not yet connected to the other components",
+            "Redis Streams to replay missed events"
           ]
         }
       ],

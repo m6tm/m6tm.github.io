@@ -331,7 +331,7 @@ export class StaticProjectRepository implements ProjectRepository {
         {
             id: 'fluidio',
             title: 'Fluidio Shop',
-            description: "Marketplace e-commerce full-stack connectant vendeurs, acheteurs et affiliés : app mobile Flutter, API Flask, temps réel WebSocket, paiements mobile money (Orange Money, MTN MoMo) et géolocalisation des boutiques.",
+            description: "Marketplace e-commerce full-stack connectant vendeurs, acheteurs et affiliés : app mobile Flutter, API Flask et boutiques à retrouver sur une carte. Le paiement mobile money (Orange Money, MTN MoMo) est en cours d'intégration.",
             image: '/projects/fluidio/bannier.png',
             tags: ['Docker', 'Inngest', 'Offline-first', 'Python', 'Flutter', 'Flask', 'Redis', 'Soketi', 'PostgreSQL'],
             tagJustifications: {
@@ -357,18 +357,18 @@ export class StaticProjectRepository implements ProjectRepository {
             features: [
                 "Trois espaces utilisateurs (acheteur, vendeur, affilié) avec conversion de profil",
                 "Boutiques privées : code boutique, QR code, deep links et thème personnalisable",
-                "Paiements Orange Money et MTN MoMo avec webhooks et notifications push",
-                "Messagerie temps réel : conversations, indicateur de frappe, accusés de lecture",
-                "Programme d'affiliation : parrainage, commissions et retraits",
-                "Géolocalisation des boutiques et produits en temps réel"
+                "Parcours de paiement Orange Money et MTN MoMo, en cours d'intégration",
+                "Messagerie entre acheteurs et vendeurs, en cours de branchement au temps réel",
+                "Espace affilié avec parrainage et demandes de retrait",
+                "Localisation des boutiques sur une carte OpenStreetMap"
             ],
-            longDescription: "Fluidio Shop est une marketplace multi-acteurs conçue pour le marché camerounais, et plus largement l'Afrique centrale. L'écosystème comprend une app mobile Flutter (espaces acheteur, vendeur et affilié à thèmes dédiés), une API Flask en architecture hexagonale (~25 modules métier), un service temps réel (messagerie, présence, notifications) et une orchestration Docker multi-environnements. Les paiements s'appuient sur Orange Money et MTN MoMo avec confirmation par webhook et notification push.",
+            longDescription: "Fluidio Shop est une marketplace multi-acteurs conçue pour le marché camerounais, et plus largement l'Afrique centrale. L'écosystème comprend une app mobile Flutter (espaces acheteur, vendeur et affilié à thèmes dédiés), une API Flask en architecture hexagonale, un service temps réel et une orchestration Docker multi-environnements. Le produit est en développement : le parcours de paiement Orange Money et MTN MoMo et les écrans de messagerie sont dessinés dans l'app, et leur branchement au backend est en cours.",
             stackDetails: [
                 {
                     category: "Backend & Infrastructure",
                     items: [
                         "API Flask 3 en architecture hexagonale : JWT, rate limiting, documentation Swagger",
-                        "PostgreSQL hébergé sur Supabase avec migrations Alembic/SQLAlchemy",
+                        "PostgreSQL avec migrations Alembic/SQLAlchemy",
                         "Orchestration Docker multi-environnements (dev, staging, prod)",
                         "Emails transactionnels Resend et jobs d'arrière-plan Inngest"
                     ]
@@ -378,15 +378,15 @@ export class StaticProjectRepository implements ProjectRepository {
                     items: [
                         "Soketi (serveur WebSocket compatible protocole Pusher), avec Redis pour rejouer les événements manqués",
                         "Firebase Cloud Messaging pour les notifications push",
-                        "Messagerie, présence et notifications multi-canal"
+                        "Accès contrôlé canal par canal, refusé par défaut"
                     ]
                 },
                 {
                     category: "Application Mobile",
                     items: [
                         "Flutter : BLoC pour la gestion d'état, GoRouter, injection de dépendances GetIt",
-                        "Isar : base de données locale pour le mode hors-ligne",
-                        "Client Pusher pour les événements temps réel, biométrie (Face ID / empreinte)"
+                        "Isar : file locale des modifications faites hors-ligne",
+                        "Un seul renouvellement de session pour toutes les requêtes en attente quand le jeton expire"
                     ]
                 },
                 {
@@ -395,7 +395,7 @@ export class StaticProjectRepository implements ProjectRepository {
                         "OpenStreetMap (flutter_map, geolocator, geocoding) : cartes interactives sans dépendance propriétaire",
                         "FL Chart : tableaux de bord vendeurs et affiliés",
                         "QR codes (qr_flutter, mobile_scanner) : boutiques et validation rapide",
-                        "Multimédia : image picker, messages vocaux (record/just_audio), lecteur vidéo"
+                        "Multimédia : choix d'images, enregistrement vocal, lecteur vidéo"
                     ]
                 }
             ],
@@ -468,9 +468,9 @@ export class StaticProjectRepository implements ProjectRepository {
                 "App mobile de terrain : annotations, ateliers, bulletins PDF avec graphiques radar",
                 "Module SMS (passerelle NEXAH) avec import CSV/Excel et envois groupés",
                 "Notifications push Firebase et emails transactionnels (Resend)",
-                "Mode hors-ligne avec synchronisation résiliente (web et mobile)"
+                "Mode hors-ligne avec synchronisation dans l'app mobile"
             ],
-            longDescription: "Pépites Academy est passée d'un site vitrine à une plateforme complète de gestion d'académie en quatre composants : un site web SvelteKit avec back-office (académiciens, séances, présences, bulletins, candidatures, SMS), une API REST Flask documentée Swagger, une app mobile Flutter dédiée au terrain (scan QR des présences, annotations, bulletins PDF) et un microservice temps réel NestJS/Socket.io. Tous les composants suivent une architecture hexagonale.",
+            longDescription: "Pépites Academy est passée d'un site vitrine à une plateforme complète de gestion d'académie en trois composants : un site web SvelteKit avec back-office (académiciens, séances, présences, bulletins, candidatures, SMS), une API REST Flask documentée Swagger et une app mobile Flutter dédiée au terrain (scan QR des présences, annotations, bulletins PDF). Un microservice temps réel NestJS/Socket.io est écrit et reste à brancher aux autres composants.",
             stackDetails: [
                 {
                     category: "Site Web & Back-office",
@@ -501,8 +501,8 @@ export class StaticProjectRepository implements ProjectRepository {
                 {
                     category: "Temps réel",
                     items: [
-                        "Microservice NestJS 11 avec gateways Socket.io",
-                        "Redis prévu pour le scaling horizontal"
+                        "Microservice NestJS 11 avec gateways Socket.io, pas encore branché aux autres composants",
+                        "Redis Streams pour rejouer les événements manqués"
                     ]
                 }
             ],
